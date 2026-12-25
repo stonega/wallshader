@@ -157,7 +157,7 @@ has no transitive dependencies. No `bun install` or network access is needed dur
 the application build. Bun is a build tool and is absent from the runtime closure.
 The existing build retains Paper's LICENSE and NOTICE.
 The Nix build applies `nix/patches/paper-liquid-metal-frame.patch` to Paper
-0.0.81 and records the change in its installed NOTICE. Liquid Metal's imported
+0.0.84 and records the change in its installed NOTICE. Liquid Metal's imported
 image path calls `smoothstep` with equal edges, whose result is
 [undefined by GLSL](https://github.com/KhronosGroup/OpenGL-Refpages/blob/main/gl4/smoothstep.xml).
 The patch defines the intended zero-width image boundary with `step`; positive

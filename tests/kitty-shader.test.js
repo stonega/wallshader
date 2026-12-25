@@ -51,10 +51,13 @@ test('logo animations embed their image atlas in the final Kitty pass', () => {
   expect(filter.pipeline).toContain('output_texture a');
 });
 
-test('texture packing preserves RGBA bytes and existing noise palettes', () => {
-  const pixels = packPixels(new Uint8Array([1, 2, 3, 255, 32, 48, 64, 128]));
-  expect([...pixels]).toEqual([0xff030201, 0x80403020]);
+test('texture packing preserves RGBA bytes and premultiplies image alpha when requested', () => {
+  const raw = new Uint8Array([1, 2, 3, 255, 32, 48, 64, 128, 200, 100, 50, 0]);
+  const pixels = packPixels(raw);
+  expect([...pixels]).toEqual([0xff030201, 0x80403020, 0x003264c8]);
   expect(quantizePixels([...pixels])).toEqual([...pixels]);
+  const premultiplied = packPixels(raw, true);
+  expect([...premultiplied]).toEqual([0xff030201, 0x80201810, 0x00000000]);
 });
 
 test('vector texture tables preserve every texel across word, vector and mip boundaries', () => {

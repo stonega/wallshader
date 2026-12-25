@@ -22,7 +22,7 @@
     "test:kitty:render": "./scripts/test-kitty-render.sh"
   },
   "dependencies": {
-    "@paper-design/shaders": "0.0.81"
+    "@paper-design/shaders": "0.0.84"
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.6"

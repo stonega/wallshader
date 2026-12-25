@@ -2,7 +2,13 @@ import { _, format } from './i18n.js';
 import Gtk from 'gi://Gtk?version=4.0';
 import Gdk from 'gi://Gdk?version=4.0';
 import GObject from 'gi://GObject';
-import { SHADERS, commonFields, isColor } from './catalog.js';
+import {
+  SHADERS,
+  commonFields,
+  fieldLimits,
+  fieldSliderRange,
+  isColor,
+} from './catalog.js';
 import { importImage } from './images.js';
 
 const column = (spacing = 8) =>
@@ -167,13 +173,31 @@ export const ShaderEditor = GObject.registerClass(
         tooltip_text: _(field.description ?? field.label),
       });
       row.append(text(_(field.label), { hexpand: true, wrap: true }));
+      const limits = fieldLimits(field);
+      const slider = fieldSliderRange(field);
       const adjustment = new Gtk.Adjustment({
-        lower: field.min,
-        upper: field.max,
+        lower: limits.min,
+        upper: limits.max,
         step_increment: field.step,
         page_increment: field.step * 10,
         value: target[field.key],
       });
+      const showScale = !['frame', 'worldWidth', 'worldHeight'].includes(
+        field.key,
+      );
+      const sliderAdjustment =
+        showScale && (slider.min !== limits.min || slider.max !== limits.max)
+          ? new Gtk.Adjustment({
+              lower: slider.min,
+              upper: slider.max,
+              step_increment: field.step,
+              page_increment: field.step * 10,
+              value: Math.max(
+                slider.min,
+                Math.min(slider.max, target[field.key]),
+              ),
+            })
+          : null;
       const digits = field.step === 1 ? 0 : 2;
       const spin = new Gtk.SpinButton({
         adjustment,
@@ -184,16 +208,31 @@ export const ShaderEditor = GObject.registerClass(
         css_classes: ['editor-value'],
       });
       spin.update_property([Gtk.AccessibleProperty.LABEL], [_(field.label)]);
+      let syncingSlider = false;
       adjustment.connect('value-changed', () => {
         target[field.key] = adjustment.value;
+        if (sliderAdjustment) {
+          syncingSlider = true;
+          sliderAdjustment.value = Math.max(
+            slider.min,
+            Math.min(slider.max, adjustment.value),
+          );
+          syncingSlider = false;
+        }
         this._emit();
       });
+      if (sliderAdjustment) {
+        sliderAdjustment.connect('value-changed', () => {
+          if (syncingSlider) return;
+          adjustment.value = sliderAdjustment.value;
+        });
+      }
       row.append(spin);
       box.append(row);
-      if (!['frame', 'worldWidth', 'worldHeight'].includes(field.key)) {
+      if (showScale) {
         const scale = new Gtk.Scale({
           orientation: Gtk.Orientation.HORIZONTAL,
-          adjustment,
+          adjustment: sliderAdjustment ?? adjustment,
           digits,
           draw_value: false,
           hexpand: true,
@@ -201,7 +240,11 @@ export const ShaderEditor = GObject.registerClass(
         scale.update_property([Gtk.AccessibleProperty.LABEL], [_(field.label)]);
         box.append(scale);
       }
-      this.numericControls.set(identifier, { spin, adjustment });
+      this.numericControls.set(identifier, {
+        spin,
+        adjustment,
+        ...(sliderAdjustment ? { sliderAdjustment } : {}),
+      });
       return box;
     }
 

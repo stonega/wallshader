@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Wallshader\n"
 "Report-Msgid-Bugs-To: https://github.com/stonega/wallshader/issues\n"
-"POT-Creation-Date: 2026-11-07 15:49+0800\n"
+"POT-Creation-Date: 2026-12-25 17:55+0800\n"
 "PO-Revision-Date: 2026-10-20 00:00+0000\n"
 "Last-Translator: Wallshader translation draft\n"
 "Language-Team: fr\n"
@@ -58,25 +58,29 @@ msgid "8x8"
 msgstr "8x8"
 
 #: po/paper-catalog.js:10
-msgid "A set of irregular folding lines (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:11
 msgid "Abstract"
 msgstr "Abstrait"
 
-#: po/paper-catalog.js:12
+#: po/paper-catalog.js:11
 msgid "Additional color inside the input shape, mixing with smoke (RGBA)"
+msgstr ""
+
+#: po/paper-catalog.js:12
+msgid ""
+"Additional distortion based in simplex noise, independent from caustic (no "
+"limits, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:13
 msgid ""
-"Additional distortion based on simplex noise, independent from caustic (0 to "
-"1)"
+"Aligns roughness into stripes: 0 = even scatter, 1 = laid-paper rows running "
+"across the angle direction, needs roughness > 0 (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:14
-msgid "Amount of image-to-paper blending, needs image (0 to 1)"
+msgid ""
+"Amount of image-to-paper blending (0 = original image color, 1 = image "
+"multiplied with the paper pattern), needs image (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:15
@@ -88,62 +92,59 @@ msgid "Angle"
 msgstr "Angle"
 
 #: po/paper-catalog.js:17
-msgid "Angle between every 2 panels (0.25 to 7)"
+msgid "Angle between every 2 panels (min 0, recommended 0 to 7)"
 msgstr ""
 
 #: po/paper-catalog.js:18
-msgid "Angle of the focal point in degrees, needs focalDistance > 0 (0 to 360)"
+msgid "Angle of the color spread in degrees, needs spread > 0, perspective < 1"
 msgstr ""
 
 #: po/paper-catalog.js:19
+msgid "Angle of the focal point in degrees, needs focalDistance > 0"
+msgstr ""
+
+#: po/paper-catalog.js:20
 msgid "Angle1"
 msgstr "Angle 1"
 
-#: po/paper-catalog.js:20
+#: po/paper-catalog.js:21
 msgid "Angle2"
 msgstr "Angle 2"
 
-#: po/paper-catalog.js:21
-msgid "Angular size of spots (0 to 1)"
+#: po/paper-catalog.js:22
+msgid "Angular size of spots (no limits, recommended 0 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:22
+#: po/paper-catalog.js:23
 msgid "Aspect Ratio"
 msgstr "Rapport d’aspect"
 
-#: po/paper-catalog.js:23
+#: po/paper-catalog.js:24
 msgid "Aspect ratio mode (0 = auto, 1 = square)"
 msgstr ""
 
-#: po/paper-catalog.js:24
-msgid "B-channel dispersion (-1 to 1)"
+#: po/paper-catalog.js:25
+msgid "B-channel dispersion (no limits, recommended -1 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:25
+#: po/paper-catalog.js:26
 msgid "Backdrop"
 msgstr "Toile de fond"
 
-#: po/paper-catalog.js:26
+#: po/paper-catalog.js:27
 msgid "Background"
 msgstr "Arrière-plan"
 
-#: po/paper-catalog.js:27
+#: po/paper-catalog.js:28
 msgid "Background (paper) color in RGBA"
 msgstr ""
 
-#: po/paper-catalog.js:28
+#: po/paper-catalog.js:29
 msgid "Background color in RGBA"
 msgstr ""
 
-#: po/paper-catalog.js:29
-msgid "Background color in RGBA, needs originalColors off"
-msgstr ""
-
 #: po/paper-catalog.js:30
-msgid ""
-"Balance of the dispersion between a soft circular zone at the centre and the "
-"rest of the image; 0 applies it evenly, -1 keeps it in the centre only, 1 "
-"keeps it at the edges only, needs spread > 0, dispersion > 0 (-1 to 1)"
+msgid "Background color in RGBA, needs originalColors off"
 msgstr ""
 
 #: po/paper-catalog.js:31
@@ -155,7 +156,7 @@ msgid "Base pattern type (0 = checks, 1 = stripes, 2 = edge)"
 msgstr ""
 
 #: po/paper-catalog.js:33
-msgid "Base size of each shape in pixels (1 to 100)"
+msgid "Base size of each shape, pixels (min 0, recommended 0 to 100)"
 msgstr ""
 
 #: po/paper-catalog.js:34
@@ -163,534 +164,553 @@ msgid "Beach"
 msgstr "Plage"
 
 #: po/paper-catalog.js:35
+msgid ""
+"Bends the spread around the image center so layers trail along circles like "
+"a vortex; each layer rotates by an angle growing along the spread, fading "
+"out beyond the inscribed circle, needs spread > 0 (no limits, recommended -1 "
+"to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:36
 msgid "Bias"
 msgstr "Biais"
 
-#: po/paper-catalog.js:36
-msgid "Black ink color in RGBA"
-msgstr ""
-
 #: po/paper-catalog.js:37
-msgid "Blend point between colors, 0.5 = equal distribution (0 to 1)"
+msgid "Black ink color in RGBA"
 msgstr ""
 
 #: po/paper-catalog.js:38
 msgid ""
-"Blend point between front and back colors, 0.5 = equal distribution (0 to 1)"
+"Blend point between colors, 0.5 = equal distribution (no limits, recommended "
+"0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:39
-msgid "Blend point between two colors, 0.5 = equal distribution (0 to 1)"
+msgid ""
+"Blend point between front and back colors, 0.5 = equal distribution (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:40
-msgid "Blending"
-msgstr "Fusion"
+msgid "Blend point between two colors, 0.5 = equal distribution (0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:41
 msgid ""
-"Blending behavior, 0 = hard stripes, 0.5 = smooth, 1 = gradual blend (0 to 1)"
+"Blend point between two colors, 0.5 = equal distribution (no limits, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:42
-msgid "Blending behavior, 0 = hard stripes, 1 = smooth gradient (0 to 1)"
-msgstr ""
+msgid "Blending"
+msgstr "Fusion"
 
 #: po/paper-catalog.js:43
+msgid "Blending behavior, sharper vs. smoother color transitions (0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:44
+msgid ""
+"Blending behavior, sharper vs. smoother color transitions (min 0, "
+"recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:45
 msgid "Blob"
 msgstr "Masse"
 
-#: po/paper-catalog.js:44
+#: po/paper-catalog.js:46
 msgid "Bloodstream"
 msgstr "Flux sanguin"
 
-#: po/paper-catalog.js:45
+#: po/paper-catalog.js:47
 msgid "Bloom"
 msgstr "Éclat"
 
-#: po/paper-catalog.js:46
+#: po/paper-catalog.js:48
 msgid "Blur"
 msgstr "Flou"
 
-#: po/paper-catalog.js:47
-msgid "Border base width (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:48
-msgid "Border edge sharpness, 0 = hard edge, 1 = smooth gradient (0 to 1)"
-msgstr ""
-
 #: po/paper-catalog.js:49
-msgid "Border radius (0 to 1)"
+msgid "Border base width (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:50
-msgid "Brightness"
-msgstr "Luminosité"
+msgid "Border edge sharpness, 0 = hard edge, 1 = smooth gradient (0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:51
-msgid "Brightness/intensity of the central glow, needs midSize > 0 (0 to 1)"
+msgid "Border radius (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:52
+msgid "Brightness"
+msgstr "Luminosité"
+
+#: po/paper-catalog.js:53
+msgid ""
+"Brightness/intensity of the central glow, needs midSize > 0 (min 0, "
+"recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:54
 msgid "Bubblegum"
 msgstr "Bubble-gum"
 
-#: po/paper-catalog.js:53
+#: po/paper-catalog.js:55
 msgid "Bubbles"
 msgstr "Bulles"
 
-#: po/paper-catalog.js:54
+#: po/paper-catalog.js:56
 msgid "Bugs"
 msgstr "Insectes"
 
-#: po/paper-catalog.js:55
+#: po/paper-catalog.js:57
 msgid "Candy"
 msgstr "Bonbon"
 
-#: po/paper-catalog.js:56
+#: po/paper-catalog.js:58
 msgid "Cauldron Pot"
 msgstr "Chaudron"
 
-#: po/paper-catalog.js:57
+#: po/paper-catalog.js:59
 msgid "Caustic"
 msgstr "Caustique"
 
-#: po/paper-catalog.js:58
+#: po/paper-catalog.js:60
 msgid ""
 "Caustic distortion power on the image edges, needs image and caustic > 0 (0 "
 "to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:59
+#: po/paper-catalog.js:61
 msgid "Cells"
 msgstr "Cellules"
 
-#: po/paper-catalog.js:60
+#: po/paper-catalog.js:62
 msgid "Center"
 msgstr "Centre"
 
-#: po/paper-catalog.js:61
+#: po/paper-catalog.js:63
 msgid "Circle"
 msgstr "Cercle"
 
-#: po/paper-catalog.js:62
+#: po/paper-catalog.js:64
 msgid "Clip"
 msgstr "Découpage"
 
-#: po/paper-catalog.js:63
+#: po/paper-catalog.js:65
 msgid "Cloud"
 msgstr "Nuage"
 
-#: po/paper-catalog.js:64
+#: po/paper-catalog.js:66
 msgid "Color Back"
 msgstr "Couleur arrière"
 
-#: po/paper-catalog.js:65
+#: po/paper-catalog.js:67
 msgid "Color Bloom"
 msgstr "Couleur de l’éclat"
 
-#: po/paper-catalog.js:66
+#: po/paper-catalog.js:68
 msgid "Color C"
 msgstr "Couleur C"
 
-#: po/paper-catalog.js:67
+#: po/paper-catalog.js:69
 msgid "Color Fill"
 msgstr "Couleur de remplissage"
 
-#: po/paper-catalog.js:68
+#: po/paper-catalog.js:70
 msgid "Color Front"
 msgstr "Couleur avant"
 
-#: po/paper-catalog.js:69
+#: po/paper-catalog.js:71
 msgid "Color Gap"
 msgstr "Couleur des espaces"
 
-#: po/paper-catalog.js:70
+#: po/paper-catalog.js:72
 msgid "Color Glow"
 msgstr "Couleur de la lueur"
 
-#: po/paper-catalog.js:71
+#: po/paper-catalog.js:73
 msgid "Color Highlight"
 msgstr "Couleur des reflets"
 
-#: po/paper-catalog.js:72
+#: po/paper-catalog.js:74
 msgid "Color Inner"
 msgstr "Couleur intérieure"
 
-#: po/paper-catalog.js:73
+#: po/paper-catalog.js:75
 msgid "Color K"
 msgstr "Couleur K"
 
-#: po/paper-catalog.js:74
+#: po/paper-catalog.js:76
 msgid "Color M"
 msgstr "Couleur M"
 
-#: po/paper-catalog.js:75
+#: po/paper-catalog.js:77
 msgid "Color Mid"
 msgstr "Couleur intermédiaire"
 
-#: po/paper-catalog.js:76
+#: po/paper-catalog.js:78
 msgid "Color Panels"
 msgstr "Couleur des panneaux"
 
-#: po/paper-catalog.js:77
+#: po/paper-catalog.js:79
 msgid "Color Paper"
 msgstr "Couleur du papier"
 
-#: po/paper-catalog.js:78
+#: po/paper-catalog.js:80
 msgid "Color Shadow"
 msgstr "Couleur des ombres"
 
-#: po/paper-catalog.js:79
+#: po/paper-catalog.js:81
 msgid "Color Steps"
 msgstr "Paliers de couleur"
 
-#: po/paper-catalog.js:80
+#: po/paper-catalog.js:82
 msgid "Color Stroke"
 msgstr "Couleur du contour"
 
-#: po/paper-catalog.js:81
+#: po/paper-catalog.js:83
 msgid "Color Tint"
 msgstr "Couleur de teinte"
 
-#: po/paper-catalog.js:82
+#: po/paper-catalog.js:84
 msgid "Color Y"
 msgstr "Couleur Y"
 
-#: po/paper-catalog.js:83
-msgid "Color behind the paper sheet in RGBA"
-msgstr ""
-
-#: po/paper-catalog.js:84
-msgid ""
-"Color gradient added over image and background, following distortion shape, "
-"needs colorShadow alpha > 0 (0 to 1)"
-msgstr ""
-
 #: po/paper-catalog.js:85
-msgid "Color highlight on the panels edges"
+msgid "Color behind the paper sheet in RGBA"
 msgstr ""
 
 #: po/paper-catalog.js:86
 msgid ""
-"Color mixing within a panel, 0 = solid, 1 = gradient, needs 2+ colors (0 to "
-"1)"
+"Color dispersion: 1 = each layer gets its own spectrum color for a chromatic "
+"aberration look, 0 = all layers keep the image color for a plain blur, needs "
+"spread > 0 (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:87
-msgid "Color of the paper sheet in RGBA"
+msgid ""
+"Color distribution along the spread: 0 = even, toward ±1 = bunched at one "
+"end of the fan and spread out at the other, needs spread > 0, count > 2 (no "
+"limits, recommended -1 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:88
-msgid "Color of the patterns over the paper sheet in RGBA"
+msgid ""
+"Color gradient added over both image and background, following the "
+"distortion shape, needs colorShadow alpha > 0 (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:89
-msgid "Color overlay blended with the rays in RGBA, needs bloom > 0"
+msgid "Color highlight on the panels edges"
 msgstr ""
 
 #: po/paper-catalog.js:90
-msgid "Color spots placement seed (0 to 100)"
+msgid ""
+"Color mixing within a panel (0 = solid panel color, 1 = gradient of two "
+"colors), needs 2+ colors (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:91
-msgid "Color tint for radial inner shadow inside cells in RGBA, needs glow > 0"
+msgid "Color of the paper sheet in RGBA"
 msgstr ""
 
 #: po/paper-catalog.js:92
-msgid "Color transition sharpness, 0 = hard edge, 1 = smooth gradient (0 to 1)"
+msgid "Color of the patterns over the paper sheet in RGBA"
 msgstr ""
 
 #: po/paper-catalog.js:93
-msgid ""
-"Color transition sharpness, 0 = hard edge, 1 = smooth gradient, needs 2+ "
-"colors (0 to 1)"
+msgid "Color overlay blended with the rays in RGBA, needs bloom > 0"
 msgstr ""
 
 #: po/paper-catalog.js:94
-msgid "Color used for cell borders/gaps in RGBA"
+msgid ""
+"Color split strength, how far the layers are pushed apart; the master "
+"control for chromatic aberration: at 0 there is no split and other color "
+"controls do nothing (no limits, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:95
-msgid ""
-"Coloring added over image/background following caustic shape, needs "
-"colorHighlight alpha > 0 (0 to 1)"
+msgid "Color spots placement seed (no limits, recommended 0 to 100)"
 msgstr ""
 
-#: po/paper-catalog.js:96 src/catalog.js:60
-msgid "Contour"
-msgstr "Contour"
+#: po/paper-catalog.js:96
+msgid "Color tint for radial inner shadow inside cells in RGBA, needs glow > 0"
+msgstr ""
 
 #: po/paper-catalog.js:97
-msgid "Contrast"
-msgstr "Contraste"
+msgid ""
+"Color transition sharpness (0 = hard edge, 1 = smooth gradient), needs 2+ "
+"colors (0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:98
 msgid ""
-"Contrast applied to the sampled image, at 0 the luminance is flat so all the "
-"dots get equal size (0 to 1)"
+"Color transition sharpness, 0 = hard edge, 1 = smooth gradient (min 0, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:99
+msgid ""
+"Color transition sharpness, 0 = hard edge, 1 = smooth gradient (no limits, "
+"recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:100
+msgid "Color used for cell borders/gaps in RGBA"
+msgstr ""
+
+#: po/paper-catalog.js:101
+msgid ""
+"Coloring added over the image/background, following the caustic shape, needs "
+"colorHighlight alpha > 0 (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:102 src/catalog.js:60
+msgid "Contour"
+msgstr "Contour"
+
+#: po/paper-catalog.js:103
+msgid "Contrast"
+msgstr "Contraste"
+
+#: po/paper-catalog.js:104
+msgid ""
+"Contrast of the sampled image: at 0 luminance is flat, so all dots are equal "
+"size and the image is lost, with originalColors, dots still take the image "
+"colors (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:105
 msgid "Count"
 msgstr "Nombre"
 
-#: po/paper-catalog.js:100
+#: po/paper-catalog.js:106
 msgid "Creased"
 msgstr "Plissé"
 
-#: po/paper-catalog.js:101
+#: po/paper-catalog.js:107
 msgid "Cross Section"
 msgstr "Coupe transversale"
 
-#: po/paper-catalog.js:102
+#: po/paper-catalog.js:108
 msgid "Crumple Count"
 msgstr "Nombre de froissements"
 
-#: po/paper-catalog.js:103
-msgid "Crumple-like facets repeating across the surface (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:104
+#: po/paper-catalog.js:109
 msgid "Crumples"
 msgstr "Froissements"
 
-#: po/paper-catalog.js:105
-msgid "Curly thread-like noise covering the surface evenly (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:106
-msgid "Cuts the paper sheet to the image frame, needs image"
-msgstr ""
-
-#: po/paper-catalog.js:107
-msgid "Cyan ink color in RGBA"
-msgstr ""
-
-#: po/paper-catalog.js:108
-msgid "Default"
-msgstr "Par défaut"
-
-#: po/paper-catalog.js:109
-msgid "Density"
-msgstr "Densité"
-
 #: po/paper-catalog.js:110
-msgid "Density of pattern stripes (1 to 10)"
+msgid ""
+"Curly thread-like noise covering the surface evenly (min 0, recommended 0 to "
+"1)"
 msgstr ""
 
 #: po/paper-catalog.js:111
-msgid "Direction of pattern animation in degrees (0 to 360)"
+msgid "Cuts the paper sheet to the image frame, needs image"
 msgstr ""
 
 #: po/paper-catalog.js:112
-msgid "Direction of the grid relative to the image in degrees (0 to 180)"
+msgid "Cyan ink color in RGBA"
 msgstr ""
 
 #: po/paper-catalog.js:113
-msgid ""
-"Direction of the heatwaves in degrees, needs innerGlow or outerGlow > 0 (0 "
-"to 360)"
-msgstr ""
+msgid "Default"
+msgstr "Par défaut"
 
 #: po/paper-catalog.js:114
-msgid ""
-"Direction of the spread in degrees, needs spread > 0, perspective < 1 (0 to "
-"360)"
-msgstr ""
+msgid "Density"
+msgstr "Densité"
 
 #: po/paper-catalog.js:115
-msgid ""
-"Direction the surface is lit from in degrees, also the roughness rows "
-"direction, needs crumples, wrinkles, folds, roughnessRows or drops > 0 (0 to "
-"360)"
+msgid "Density of pattern stripes (no limits, recommended 1 to 10)"
 msgstr ""
 
 #: po/paper-catalog.js:116
+msgid "Direction of pattern animation in degrees, angle relative to the shape"
+msgstr ""
+
+#: po/paper-catalog.js:117
+msgid "Direction of the grid relative to the image in degrees"
+msgstr ""
+
+#: po/paper-catalog.js:118
+msgid ""
+"Direction of the heatwaves in degrees (angle relative to the shape), needs "
+"innerGlow or outerGlow > 0"
+msgstr ""
+
+#: po/paper-catalog.js:119
 msgid "Dispersion"
 msgstr "Dispersion"
 
-#: po/paper-catalog.js:117
+#: po/paper-catalog.js:120
 msgid "Dispersion Color"
 msgstr "Couleur de dispersion"
 
-#: po/paper-catalog.js:118
+#: po/paper-catalog.js:121
 msgid "Dispersion Shift"
 msgstr "Décalage de dispersion"
 
-#: po/paper-catalog.js:119
-msgid "Distance from the bottom edge to the effect (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:120
-msgid "Distance from the left edge to the effect (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:121
-msgid "Distance from the right edge to the effect (0 to 1)"
-msgstr ""
-
 #: po/paper-catalog.js:122
-msgid "Distance from the top edge to the effect (0 to 1)"
+msgid ""
+"Displaces both dot positions and color sampling points (positions only with "
+"sharp type); naturally makes the background more visible (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:123
-msgid "Distance of the focal point from center (0 to 3)"
+msgid "Distance from the bottom edge to the effect (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:124
+msgid "Distance from the left edge to the effect (0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:125
+msgid "Distance from the right edge to the effect (0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:126
+msgid "Distance from the top edge to the effect (0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:127
+msgid "Distance of the focal point from center (no limits, recommended 0 to 3)"
+msgstr ""
+
+#: po/paper-catalog.js:128
 msgid "Distortion"
 msgstr "Distorsion"
 
-#: po/paper-catalog.js:125
+#: po/paper-catalog.js:129
 msgid "Distortion Freq"
 msgstr "Fréquence de distorsion"
 
-#: po/paper-catalog.js:126
+#: po/paper-catalog.js:130
 msgid "Distortion Shape"
 msgstr "Forme de distorsion"
 
-#: po/paper-catalog.js:127
+#: po/paper-catalog.js:131
 msgid "Distortion Shift"
 msgstr "Décalage de distorsion"
 
-#: po/paper-catalog.js:128
-msgid "Distortion between color bands (0 to 1)"
+#: po/paper-catalog.js:132
+msgid "Distortion between color bands (no limits, recommended 0 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:129
+#: po/paper-catalog.js:133
 msgid "Dithering"
 msgstr "Tramage"
 
-#: po/paper-catalog.js:130
+#: po/paper-catalog.js:134
 msgid ""
 "Dithering type (1 = random, 2 = 2x2 Bayer, 3 = 4x4 Bayer, 4 = 8x8 Bayer)"
 msgstr ""
 
-#: po/paper-catalog.js:131
+#: po/paper-catalog.js:135
 msgid "Dot Grid"
 msgstr "Grille de points"
 
-#: po/paper-catalog.js:132
+#: po/paper-catalog.js:136
 msgid "Dot Orbit"
 msgstr "Orbite de points"
 
-#: po/paper-catalog.js:133
+#: po/paper-catalog.js:137
 msgid "Dot radius relative to cell size (0 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:134
+#: po/paper-catalog.js:138
 msgid "Dot shape style (0 = dots, 1 = ink, 2 = sharp)"
 msgstr ""
 
-#: po/paper-catalog.js:135
+#: po/paper-catalog.js:139
 msgid "Dot style (0 = classic, 1 = gooey, 2 = holes, 3 = soft)"
 msgstr ""
 
-#: po/paper-catalog.js:136
+#: po/paper-catalog.js:140
 msgid "Dots"
 msgstr "Points"
 
-#: po/paper-catalog.js:137
+#: po/paper-catalog.js:141
+msgid "Dots edge softness (0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:142
 msgid "Droplet"
 msgstr "Gouttelette"
 
-#: po/paper-catalog.js:138
+#: po/paper-catalog.js:143
 msgid "Drops"
 msgstr "Gouttes"
 
-#: po/paper-catalog.js:139
+#: po/paper-catalog.js:144
 msgid "Duotone"
 msgstr "Bichromie"
 
-#: po/paper-catalog.js:140
-msgid "Edge softness of dots (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:141
+#: po/paper-catalog.js:145
 msgid "Edges"
 msgstr "Bords"
 
-#: po/paper-catalog.js:142 src/window.js:299
+#: po/paper-catalog.js:146 src/window.js:299
 msgid "Effects"
 msgstr "Effets"
 
-#: po/paper-catalog.js:143
+#: po/paper-catalog.js:147
 msgid "Ether"
 msgstr "Éther"
 
-#: po/paper-catalog.js:144
-msgid "Extra distortion along the grid lines (0 to 1)"
+#: po/paper-catalog.js:148
+msgid ""
+"Even facet pattern over the surface; looks like crumple lines but repeats "
+"instead of being counted; shaped by seed and angle (min 0, recommended 0 to "
+"1)"
 msgstr ""
 
-#: po/paper-catalog.js:145
-msgid "Extra stroke width at the center, needs strokeWidth ≠ 0.5 (0 to 1)"
+#: po/paper-catalog.js:149
+msgid "Extra distortion along the grid lines (no limits, recommended 0 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:146
+#: po/paper-catalog.js:150
 msgid "Fade In"
 msgstr "Apparition"
 
-#: po/paper-catalog.js:147
+#: po/paper-catalog.js:151
 msgid "Fade Out"
 msgstr "Disparition"
 
-#: po/paper-catalog.js:148
+#: po/paper-catalog.js:152
 msgid "Falloff"
 msgstr "Atténuation"
 
-#: po/paper-catalog.js:149
+#: po/paper-catalog.js:153
 msgid "Fiber"
 msgstr "Fibres"
 
-#: po/paper-catalog.js:150
+#: po/paper-catalog.js:154
 msgid "Fiber Size"
 msgstr "Taille des fibres"
 
-#: po/paper-catalog.js:151
-msgid "Fine grain covering the surface evenly (0 to 1)"
+#: po/paper-catalog.js:155
+msgid "Fine grain covering the surface evenly (min 0, recommended 0 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:152
+#: po/paper-catalog.js:156
 msgid "Fire"
 msgstr "Feu"
 
-#: po/paper-catalog.js:153
+#: po/paper-catalog.js:157
 msgid "First contact"
 msgstr "Premier contact"
 
-#: po/paper-catalog.js:154
+#: po/paper-catalog.js:158
 msgid "Fisheye"
 msgstr "Œil-de-poisson"
 
-#: po/paper-catalog.js:155
+#: po/paper-catalog.js:159
 msgid "Flat"
 msgstr "Plat"
-
-#: po/paper-catalog.js:156
-msgid ""
-"Flat black dot size adjustment applied uniformly, needs colorK alpha > 0 (0 "
-"to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:157
-msgid ""
-"Flat cyan dot size adjustment applied uniformly, needs colorC alpha > 0 (0 "
-"to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:158
-msgid ""
-"Flat magenta dot size adjustment applied uniformly, needs colorM alpha > 0 "
-"(0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:159
-msgid ""
-"Flat yellow dot size adjustment applied uniformly, needs colorY alpha > 0 (0 "
-"to 1)"
-msgstr ""
 
 #: po/paper-catalog.js:160
 msgid "Flood C"
@@ -770,94 +790,96 @@ msgstr "Fréquence"
 
 #: po/paper-catalog.js:179
 msgid ""
-"Frequency of the noise, 0 to 1 mapped internally to 0 to 18; higher is "
-"finer, needs spread > 0, noise > 0"
+"Frequency step, typically around 2. Defines how compressed the pattern is, "
+"needs octaveCount > 1 (1.5 to 10)"
 msgstr ""
 
 #: po/paper-catalog.js:180
-msgid ""
-"Frequency step, defines how compressed the pattern is, needs octaveCount > 1 "
-"(1.5 to 10)"
-msgstr ""
-
-#: po/paper-catalog.js:181
 msgid "Gain C"
 msgstr "Gain C"
 
-#: po/paper-catalog.js:182
+#: po/paper-catalog.js:181
 msgid "Gain K"
 msgstr "Gain K"
 
-#: po/paper-catalog.js:183
+#: po/paper-catalog.js:182
 msgid "Gain M"
 msgstr "Gain M"
 
-#: po/paper-catalog.js:184
+#: po/paper-catalog.js:183
 msgid "Gain Y"
 msgstr "Gain Y"
 
-#: po/paper-catalog.js:185
+#: po/paper-catalog.js:184
 msgid "Gap"
 msgstr "Espace"
 
-#: po/paper-catalog.js:186
+#: po/paper-catalog.js:185
 msgid "Gap X"
 msgstr "Espace X"
 
-#: po/paper-catalog.js:187
+#: po/paper-catalog.js:186
 msgid "Gap Y"
 msgstr "Espace Y"
 
-#: po/paper-catalog.js:188
+#: po/paper-catalog.js:187
 msgid "Gem Smoke"
 msgstr "Fumée de gemme"
 
-#: po/paper-catalog.js:189
+#: po/paper-catalog.js:188
 msgid "Ghost"
 msgstr "Fantôme"
 
-#: po/paper-catalog.js:190
+#: po/paper-catalog.js:189
 msgid "Glass"
 msgstr "Verre"
 
-#: po/paper-catalog.js:191
-msgid "Glass distortion and softness on the image edges (0 to 1)"
+#: po/paper-catalog.js:190
+msgid ""
+"Glass distortion and softness on the image edges (min 0, recommended 0 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:192
+#: po/paper-catalog.js:191
 msgid "Glow"
 msgstr "Lueur"
 
-#: po/paper-catalog.js:193
+#: po/paper-catalog.js:192
 msgid "God Rays"
 msgstr "Rayons divins"
 
-#: po/paper-catalog.js:194
+#: po/paper-catalog.js:193
 msgid "Gradient"
 msgstr "Dégradé"
 
-#: po/paper-catalog.js:195
-msgid "Gradient decay, 0 = equal color distribution (-1 to 1)"
+#: po/paper-catalog.js:194
+msgid ""
+"Gradient decay, 0 = equal color distribution (min -1, recommended -1 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:196
+#: po/paper-catalog.js:195
 msgid "Grain Gradient"
 msgstr "Dégradé granuleux"
 
-#: po/paper-catalog.js:197
+#: po/paper-catalog.js:196
 msgid "Grain Mixer"
 msgstr "Mélange de grain"
 
-#: po/paper-catalog.js:198
+#: po/paper-catalog.js:197
 msgid "Grain Overlay"
 msgstr "Superposition de grain"
 
-#: po/paper-catalog.js:199
+#: po/paper-catalog.js:198
 msgid "Grain Size"
 msgstr "Taille du grain"
 
+#: po/paper-catalog.js:199
+msgid "Grain applied across the entire graphic (min 0, recommended 0 to 1)"
+msgstr ""
+
 #: po/paper-catalog.js:200
-msgid "Grain applied across the entire graphic (0 to 1)"
+msgid ""
+"Grain texture size for both grain and overlay, relative to image box, needs "
+"grainMixer or grainOverlay > 0 (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:201
@@ -886,35 +908,37 @@ msgid ""
 msgstr ""
 
 #: po/paper-catalog.js:207
-msgid "Grid size relative to the image box (0 to 1)"
+msgid "Grid size relative to the image box (min 0, recommended 0.01 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:208
-msgid "Grid type (0 = square, 1 = hex)"
+msgid "Grid size, relative to image box (min 0, recommended 0.01 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:209
+msgid "Grid type (0 = square, 1 = hex)"
+msgstr ""
+
+#: po/paper-catalog.js:210
 msgid "Groovy"
 msgstr "Groovy"
 
-#: po/paper-catalog.js:210
+#: po/paper-catalog.js:211
 msgid "Halftone CMYK"
 msgstr "Demi-teintes CMJN"
 
-#: po/paper-catalog.js:211
+#: po/paper-catalog.js:212
 msgid "Halftone Dots"
 msgstr "Points de demi-teintes"
-
-#: po/paper-catalog.js:212
-msgid "Halftone cell size (0 to 1)"
-msgstr ""
 
 #: po/paper-catalog.js:213
 msgid "Hallucinatory"
 msgstr "Hallucinatoire"
 
 #: po/paper-catalog.js:214
-msgid "Heat intensity near the edges of the input shape (0 to 1)"
+msgid ""
+"Heat intensity near the edges of the input shape (no limits, recommended 0 "
+"to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:215
@@ -935,17 +959,20 @@ msgstr ""
 
 #: po/paper-catalog.js:219
 msgid ""
-"How far from the center the swirl colors begin to appear, needs twist > 0 (0 "
-"to 1)"
+"How far from the center the swirl colors begin to appear, needs twist > 0 "
+"(min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:220
 msgid ""
-"How much stroke loses width away from center, 0 = full visibility (0 to 1)"
+"How much the image bends with the paper surface; negative values bend it the "
+"opposite way, needs image (no limits, recommended -1 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:221
-msgid "How much the image bends with the paper surface, needs image (-1 to 1)"
+msgid ""
+"How much the stroke thins away from center, 0 = constant width (-1 to 1, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:222
@@ -965,32 +992,32 @@ msgid "Image Y"
 msgstr "Image Y"
 
 #: po/paper-catalog.js:226
-msgid "Image contrast adjustment (0 to 2)"
-msgstr ""
-
-#: po/paper-catalog.js:227
 msgid "Infrared"
 msgstr "Infrarouge"
 
-#: po/paper-catalog.js:228
+#: po/paper-catalog.js:227
 msgid "Ink"
 msgstr "Encre"
 
-#: po/paper-catalog.js:229
+#: po/paper-catalog.js:228
 msgid "Ink Drops"
 msgstr "Gouttes d’encre"
 
-#: po/paper-catalog.js:230
+#: po/paper-catalog.js:229
 msgid "Inner Distortion"
 msgstr "Distorsion intérieure"
 
-#: po/paper-catalog.js:231
+#: po/paper-catalog.js:230
 msgid "Inner Glow"
 msgstr "Lueur intérieure"
 
-#: po/paper-catalog.js:232
+#: po/paper-catalog.js:231
 msgid "Inner Shape"
 msgstr "Forme intérieure"
+
+#: po/paper-catalog.js:232
+msgid "Input image contrast (no limits, recommended 0 to 2)"
+msgstr ""
 
 #: po/paper-catalog.js:233
 msgid "Intensity"
@@ -1035,1316 +1062,1409 @@ msgid "Length"
 msgstr "Longueur"
 
 #: po/paper-catalog.js:243
+msgid "Length of the rays (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:244
 msgid "Lens Bulge"
 msgstr "Bombement de lentille"
 
-#: po/paper-catalog.js:244
+#: po/paper-catalog.js:245
 msgid "Lens Circle"
 msgstr "Cercle de lentille"
 
-#: po/paper-catalog.js:245
+#: po/paper-catalog.js:246
 msgid "Lens Distortion"
 msgstr "Distorsion de lentille"
 
-#: po/paper-catalog.js:246
-msgid "Lights"
-msgstr "Lumières"
-
 #: po/paper-catalog.js:247
-msgid "Line"
-msgstr "Ligne"
+msgid ""
+"Lens warp of the image geometry, applied before the color spread: 0 = flat, "
+"positive = fisheye bulge, negative = pincushion; strong positive values fade "
+"the corners (no limits, recommended -1 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:248
 msgid ""
-"Line shape, 0 = zigzag, 1 = sine, 2-3 = irregular waves, fractional values "
-"morph between shapes, needs amplitude > 0, frequency > 0 (0 to 3)"
+"Light direction in degrees, clockwise from the canvas top; also sets the "
+"direction of the roughness rows, needs crumples, wrinkles, folds, "
+"roughnessRows or drops > 0"
 msgstr ""
 
 #: po/paper-catalog.js:249
+msgid "Lights"
+msgstr "Lumières"
+
+#: po/paper-catalog.js:250
+msgid "Line"
+msgstr "Ligne"
+
+#: po/paper-catalog.js:251
+msgid ""
+"Line shape: 0 = zigzag, 1 = sine, 2 and 3 = irregular waves, morphing "
+"gradually in between, needs amplitude > 0, frequency > 0 (0 to 3)"
+msgstr ""
+
+#: po/paper-catalog.js:252
 msgid "Linear"
 msgstr "Linéaire"
 
-#: po/paper-catalog.js:250
-msgid ""
-"Lines the roughness up into stripes, 0 = even scatter, 1 = laid-paper rows, "
-"needs roughness > 0 (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:251
+#: po/paper-catalog.js:253
 msgid "Liquid Metal"
 msgstr "Métal liquide"
 
-#: po/paper-catalog.js:252
+#: po/paper-catalog.js:254
 msgid "Live Ink"
 msgstr "Encre animée"
 
-#: po/paper-catalog.js:253
+#: po/paper-catalog.js:255
 msgid "Lo-Fi"
 msgstr "Lo-fi"
 
-#: po/paper-catalog.js:254 src/window.js:301
+#: po/paper-catalog.js:256 src/window.js:301
 msgid "Logo Animations"
 msgstr "Animations de logo"
 
-#: po/paper-catalog.js:255
-msgid "Luminosity of the crossing points (0 to 1)"
+#: po/paper-catalog.js:257
+msgid "Luminosity of the crossing points (min 0, recommended 0 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:256
+#: po/paper-catalog.js:258
 msgid "Magenta ink color in RGBA"
 msgstr ""
 
-#: po/paper-catalog.js:257
+#: po/paper-catalog.js:259
 msgid "Margin Bottom"
 msgstr "Marge inférieure"
 
-#: po/paper-catalog.js:258
+#: po/paper-catalog.js:260
 msgid "Margin Left"
 msgstr "Marge gauche"
 
-#: po/paper-catalog.js:259
+#: po/paper-catalog.js:261
 msgid "Margin Right"
 msgstr "Marge droite"
 
-#: po/paper-catalog.js:260
+#: po/paper-catalog.js:262
 msgid "Margin Top"
 msgstr "Marge supérieure"
 
-#: po/paper-catalog.js:261
-msgid "Maximum dot size relative to grid cell (0 to 2)"
-msgstr ""
-
-#: po/paper-catalog.js:262
-msgid ""
-"Maximum orbit distance around cell center, dots are static at 0 (0 to 1)"
-msgstr ""
-
 #: po/paper-catalog.js:263
+msgid "Maximum dot size, relative to the grid cell (min 0, recommended 0 to 2)"
+msgstr ""
+
+#: po/paper-catalog.js:264
+msgid ""
+"Maximum orbit distance, dots are static at spreading = 0 (-2 to 2, "
+"recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:265
 msgid "Mesh Gradient"
 msgstr "Dégradé maillé"
 
-#: po/paper-catalog.js:264
+#: po/paper-catalog.js:266
 msgid "Metaballs"
 msgstr "Métaballes"
 
-#: po/paper-catalog.js:265
+#: po/paper-catalog.js:267
 msgid "Mid Intensity"
 msgstr "Intensité centrale"
 
-#: po/paper-catalog.js:266
+#: po/paper-catalog.js:268
 msgid "Mid Size"
 msgstr "Taille centrale"
 
-#: po/paper-catalog.js:267
+#: po/paper-catalog.js:269
 msgid "Mixing"
 msgstr "Mélange"
 
-#: po/paper-catalog.js:268
+#: po/paper-catalog.js:270
 msgid "Mosaic"
 msgstr "Mosaïque"
 
-#: po/paper-catalog.js:269 src/catalog.js:52
+#: po/paper-catalog.js:271 src/catalog.js:52
 msgid "Moss"
 msgstr "Mousse"
 
-#: po/paper-catalog.js:270
+#: po/paper-catalog.js:272
+msgid ""
+"Moves the noise diagonally; works as a seed for a different scatter, needs "
+"spread > 0, noise > 0 (no limits, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:273
 msgid "Natural"
 msgstr "Naturel"
 
-#: po/paper-catalog.js:271
+#: po/paper-catalog.js:274
 msgid "Nectar"
 msgstr "Nectar"
 
-#: po/paper-catalog.js:272
+#: po/paper-catalog.js:275
 msgid "Neuro Noise"
 msgstr "Bruit neuronal"
 
-#: po/paper-catalog.js:273
+#: po/paper-catalog.js:276
 msgid "Newspaper"
 msgstr "Journal"
 
-#: po/paper-catalog.js:274
+#: po/paper-catalog.js:277
 msgid "Nintendo Water"
 msgstr "Eau Nintendo"
 
-#: po/paper-catalog.js:275
+#: po/paper-catalog.js:278
 msgid "Noir"
 msgstr "Noir"
 
-#: po/paper-catalog.js:276
+#: po/paper-catalog.js:279
 msgid "Noise"
 msgstr "Bruit"
 
-#: po/paper-catalog.js:277
+#: po/paper-catalog.js:280
 msgid "Noise Frequency"
 msgstr "Fréquence du bruit"
 
-#: po/paper-catalog.js:278
+#: po/paper-catalog.js:281
 msgid "Noise Iterations"
 msgstr "Itérations du bruit"
 
-#: po/paper-catalog.js:279
+#: po/paper-catalog.js:282
 msgid "Noise Offset"
 msgstr "Décalage du bruit"
 
-#: po/paper-catalog.js:280
+#: po/paper-catalog.js:283
 msgid "Noise Scale"
 msgstr "Échelle du bruit"
 
-#: po/paper-catalog.js:281
-msgid ""
-"Noise distortion applied over the canvas, needs noiseFrequency > 0 (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:282
-msgid "Noise distortion over the stripes pattern (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:283
-msgid "Noise frequency (0.01 to 5)"
-msgstr ""
-
 #: po/paper-catalog.js:284
-msgid "Noise frequency, needs noise > 0 (0 to 1)"
+msgid ""
+"Noise distortion applied over the canvas, needs noiseFrequency > 0 (min 0, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:285
-msgid "Northern lights"
-msgstr "Aurores boréales"
+msgid ""
+"Noise distortion over the spread direction within the spread distance, needs "
+"spread > 0 (min 0, recommended 0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:286
-msgid "Number of balls, fractional values shrink the last ball (1 to 20)"
+msgid ""
+"Noise distortion over the stripes pattern (no limits, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:287
-msgid "Number of color bands, 0 = concentric ripples (0 to 15)"
+msgid "Noise frequency (min 0, recommended 0 to 5)"
 msgstr ""
 
 #: po/paper-catalog.js:288
-msgid "Number of colors to use, applies to both color modes (1 to 7)"
+msgid ""
+"Noise frequency (scale), higher value gives more detailed distortion, needs "
+"spread > 0, noise > 0 (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:289
-msgid ""
-"Number of extra colors between base colors, 1 = N colors, 2 = 2×N, etc., "
-"needs 2+ colors (1 to 10)"
+msgid "Noise frequency, needs noise > 0 (0 to 2)"
 msgstr ""
 
 #: po/paper-catalog.js:290
-msgid ""
-"Number of extra colors between base colors, 1 = N colors, 2 = 2×N, etc., "
-"needs 2+ colors (1 to 3)"
+msgid "Noise frequency, needs noise > 0 (min 0, recommended 0 to 2)"
 msgstr ""
 
 #: po/paper-catalog.js:291
-msgid ""
-"Number of extra colors between base colors, 1 = N colors, 2 = 2×N, etc., "
-"needs 2+ colors (1 to 4)"
-msgstr ""
+msgid "Northern lights"
+msgstr "Aurores boréales"
 
 #: po/paper-catalog.js:292
-msgid "Number of facets in the crumple field, needs crumples > 0 (2 to 15)"
+msgid "Number of balls, fractional values shrink the last ball (1 to 20)"
 msgstr ""
 
 #: po/paper-catalog.js:293
-msgid "Number of layered swirl passes as an integer, needs swirl > 0 (2 to 20)"
+msgid ""
+"Number of color bands, 0 for concentric ripples (min 0, integer, recommended "
+"0 to 15)"
 msgstr ""
 
 #: po/paper-catalog.js:294
-msgid "Number of noise layers, more layers gives more details (1 to 8)"
+msgid ""
+"Number of color layers in the spread: more blend into a blur, fewer stay as "
+"separate ghost copies, needs spread > 0 (2 to 50, integer)"
 msgstr ""
 
 #: po/paper-catalog.js:295
-msgid ""
-"Number of sampled color layers along the spread; higher is smoother and "
-"costlier, needs spread > 0 (2 to 50)"
+msgid "Number of colors to use, applies to both color modes (1 to 7, integer)"
 msgstr ""
 
 #: po/paper-catalog.js:296
-msgid "Number of spots added for each color (1 to 4)"
+msgid ""
+"Number of extra colors between base colors (1 = N colors, 2 = 2×N, 3 = 3×N, "
+"…), needs 2+ colors (1 to 4, integer)"
 msgstr ""
 
 #: po/paper-catalog.js:297
-msgid "Octave Count"
-msgstr "Nombre d’octaves"
+msgid ""
+"Number of extra colors between base colors (1 = N colors, 2 = 2×N, 3 = 3×N, "
+"…), needs 2+ colors (1 to 5, integer)"
+msgstr ""
 
 #: po/paper-catalog.js:298
-msgid "Offset"
-msgstr "Décalage"
+msgid ""
+"Number of extra colors between base colors (1 = N colors, 2 = 2×N, 3 = 3×N, "
+"…), needs 2+ colors (min 1, integer, recommended 1 to 10)"
+msgstr ""
 
 #: po/paper-catalog.js:299
 msgid ""
-"Offsets the noise pattern for a different seed, 0 to 1 mapped internally to "
-"0 to 30, needs spread > 0, noise > 0"
+"Number of facets in the crumple field, needs crumples > 0 (2 to 15, integer)"
 msgstr ""
 
 #: po/paper-catalog.js:300
 msgid ""
-"One-directional blur over the image and extra blur around edges (0 to 1)"
+"Number of layered swirl passes (integer), needs swirl > 0 (1 to 20, integer)"
 msgstr ""
 
 #: po/paper-catalog.js:301
-msgid "Opacity Range"
-msgstr "Plage d’opacité"
+msgid ""
+"Number of noise layers, more layers gives more details (1 to 8, integer)"
+msgstr ""
 
 #: po/paper-catalog.js:302
-msgid "Opening"
-msgstr "Ouverture"
+msgid "Number of rays (min 0, recommended 0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:303
-msgid "Optional noisy shape extending the border (0 to 1)"
+msgid "Number of spots added for each color (1 to 4, integer)"
 msgstr ""
 
 #: po/paper-catalog.js:304
-msgid "Optional pulsing animation intensity (0 to 1)"
-msgstr ""
+msgid "Octave Count"
+msgstr "Nombre d’octaves"
 
 #: po/paper-catalog.js:305
-msgid "Original Colors"
-msgstr "Couleurs d’origine"
+msgid "Offset"
+msgstr "Décalage"
 
 #: po/paper-catalog.js:306
-msgid "Outer Distortion"
-msgstr "Distorsion extérieure"
+msgid ""
+"One-directional blur over the image and extra blur around the edges (0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:307
-msgid "Outer Glow"
-msgstr "Lueur extérieure"
+msgid "Opacity Range"
+msgstr "Plage d’opacité"
 
 #: po/paper-catalog.js:308
-msgid "Outline stroke width in pixels, needs colorStroke alpha > 0 (0 to 50)"
-msgstr ""
+msgid "Opening"
+msgstr "Ouverture"
 
 #: po/paper-catalog.js:309
 msgid ""
-"Overall amount of color dispersion; 1 gives each layer its own color from "
-"the spectrum, 0 keeps the original image color, needs spread > 0 (0 to 1)"
+"Optional noisy shape extending the border shape (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:310
-msgid "Overlay color in RGBA (color burn blending used)"
+msgid "Optional pulsing animation (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:311
-msgid "Panel length relative to total height (0 to 3)"
-msgstr ""
+msgid "Original Colors"
+msgstr "Couleurs d’origine"
 
 #: po/paper-catalog.js:312
-msgid "Pans the image horizontally behind the effect; 0 is centred (-1 to 1)"
-msgstr ""
+msgid "Outer Distortion"
+msgstr "Distorsion extérieure"
 
 #: po/paper-catalog.js:313
-msgid "Pans the image vertically behind the effect; 0 is centred (-1 to 1)"
-msgstr ""
+msgid "Outer Glow"
+msgstr "Lueur extérieure"
 
 #: po/paper-catalog.js:314
-msgid "Paper Texture"
-msgstr "Texture de papier"
+msgid ""
+"Outline stroke width, pixels, needs colorStroke alpha > 0 (min 0, "
+"recommended 0 to 100)"
+msgstr ""
 
 #: po/paper-catalog.js:315
-msgid "Passion"
-msgstr "Passion"
+msgid "Overlay color in RGBA (color burn blending used)"
+msgstr ""
 
 #: po/paper-catalog.js:316
-msgid "Pattern horizontal spacing in pixels (2 to 500)"
+msgid "Panel length, relative to total height (min 0, recommended 0 to 3)"
 msgstr ""
 
 #: po/paper-catalog.js:317
-msgid "Pattern scale relative to the image (0.01 to 7)"
+msgid ""
+"Pans the image horizontally behind the effect without moving the effect, 0 = "
+"centered (no limits, recommended -1 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:318
-msgid "Pattern vertical spacing in pixels (2 to 500)"
+msgid ""
+"Pans the image vertically behind the effect without moving the effect, 0 = "
+"centered (no limits, recommended -1 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:319
-msgid "Perlin Noise"
-msgstr "Bruit de Perlin"
+msgid "Paper Texture"
+msgstr "Texture de papier"
 
 #: po/paper-catalog.js:320
-msgid ""
-"Perlin noise octaves number, more octaves for more detailed patterns (1 to 8)"
-msgstr ""
+msgid "Passion"
+msgstr "Passion"
 
 #: po/paper-catalog.js:321
-msgid "Persistence"
-msgstr "Persistance"
+msgid "Pattern horizontal spacing, pixels (min 0, recommended 0 to 1000)"
+msgstr ""
 
 #: po/paper-catalog.js:322
-msgid "Perspective"
-msgstr "Perspective"
+msgid "Pattern scale relative to the image (min 0, recommended 0.01 to 7)"
+msgstr ""
 
 #: po/paper-catalog.js:323
-msgid "Phase offset applied to the X-axis wave, needs waveX > 0 (0 to 1)"
+msgid "Pattern vertical spacing, pixels (min 0, recommended 0 to 1000)"
 msgstr ""
 
 #: po/paper-catalog.js:324
-msgid "Phase offset applied to the Y-axis wave, needs waveY > 0 (0 to 1)"
-msgstr ""
+msgid "Perlin Noise"
+msgstr "Bruit de Perlin"
 
 #: po/paper-catalog.js:325
-msgid "Pixel size of dithering grid (0.5 to 20)"
+msgid ""
+"Perlin noise octaves number, more octaves for more detailed patterns (1 to "
+"8, integer)"
 msgstr ""
 
 #: po/paper-catalog.js:326
-msgid "Positions"
-msgstr "Positions"
+msgid "Persistence"
+msgstr "Persistance"
 
 #: po/paper-catalog.js:327
-msgid "Post-processing black/white grain overlay (0 to 1)"
-msgstr ""
+msgid "Perspective"
+msgstr "Perspective"
 
 #: po/paper-catalog.js:328
 msgid ""
-"Power of 2nd layer of caustic distortion, needs caustic or highlights > 0 (0 "
-"to 1)"
+"Phase offset applied to the X-axis wave, needs waveX > 0 (no limits, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:329
-msgid "Power of caustic distortion, needs image (0 to 1)"
+msgid ""
+"Phase offset applied to the Y-axis wave, needs waveY > 0 (no limits, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:330
-msgid "Power of distortion applied within each stripe (0 to 1)"
+msgid "Pixel size of dithering grid"
 msgstr ""
 
 #: po/paper-catalog.js:331
-msgid "Power of glow, 0 = normal blending, 1 = additive blending (0 to 1)"
+msgid ""
+"Pixel size of dithering grid; linked to the screen space, not to the image "
+"box (min 0, recommended 0.1 to 120)"
 msgstr ""
 
 #: po/paper-catalog.js:332
-msgid "Power of organic noise distortion (0 to 1)"
-msgstr ""
+msgid "Positions"
+msgstr "Positions"
 
 #: po/paper-catalog.js:333
-msgid "Power of shape distortion applied along the spiral (0 to 1)"
+msgid "Post-processing b/w grain overlay (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:334
 msgid ""
-"Power of smoke distortion inside the input shape, needs innerGlow > 0 (0 to "
-"1)"
+"Power of 2nd layer of caustic distortion, needs caustic or highlights > 0 "
+"(min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:335
 msgid ""
-"Power of smoke distortion outside the input shape, needs outerGlow > 0 (0 to "
-"1)"
+"Power of caustic distortion, needs image (no limits, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:336
-msgid "Power of vortex distortion (0 to 1)"
+msgid ""
+"Power of distortion applied within each stripe (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:337
+msgid ""
+"Power of glow, 0 = normal color blending, 1 = fully additive blending (min "
+"0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:338
+msgid "Power of organic noise distortion (no limits, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:339
+msgid ""
+"Power of shape distortion applied along the spiral (no limits, recommended 0 "
+"to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:340
+msgid ""
+"Power of smoke distortion inside the input shape, defined by the alpha "
+"channel, needs innerGlow > 0 (no limits, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:341
+msgid ""
+"Power of smoke distortion outside the input shape, defined by the alpha "
+"channel, needs outerGlow > 0 (no limits, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:342
+msgid "Power of vortex distortion (no limits, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:343
 msgid ""
 "Predefined shape mask, needs no image (0 = none, 1 = circle, 2 = daisy, 3 = "
 "diamond, 4 = metaballs)"
 msgstr ""
 
-#: po/paper-catalog.js:338
+#: po/paper-catalog.js:344
 msgid "Proportion"
 msgstr "Proportion"
 
-#: po/paper-catalog.js:339
-msgid ""
-"Proportional black dot size gain, needs colorK alpha > 0 (enhances existing "
-"dots, -1 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:340
-msgid ""
-"Proportional cyan dot size gain, needs colorC alpha > 0 (enhances existing "
-"dots, -1 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:341
-msgid ""
-"Proportional magenta dot size gain, needs colorM alpha > 0 (enhances "
-"existing dots, -1 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:342
-msgid ""
-"Proportional yellow dot size gain, needs colorY alpha > 0 (enhances existing "
-"dots, -1 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:343
-msgid "Pulse"
-msgstr "Pulsation"
-
-#: po/paper-catalog.js:344
-msgid "Pulsing Border"
-msgstr "Bordure pulsante"
-
 #: po/paper-catalog.js:345
-msgid "Purple"
-msgstr "Violet"
+msgid ""
+"Proportional black gain that enhances existing dots, needs colorK alpha > 0 "
+"(-1 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:346
-msgid "R-channel dispersion (-1 to 1)"
+msgid ""
+"Proportional cyan gain that enhances existing dots, needs colorC alpha > 0 "
+"(-1 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:347
-msgid "Radial"
-msgstr "Radial"
+msgid ""
+"Proportional magenta gain that enhances existing dots, needs colorM alpha > "
+"0 (-1 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:348
-msgid "Radial distortion frequency, needs distortion > 0 (0 to 20)"
+msgid ""
+"Proportional yellow gain that enhances existing dots, needs colorY alpha > 0 "
+"(-1 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:349
-msgid "Radial distortion offset, needs distortion > 0 (-1 to 1)"
-msgstr ""
+msgid "Pulse"
+msgstr "Pulsation"
 
 #: po/paper-catalog.js:350
-msgid ""
-"Radial lens warp of the image geometry; positive bulges out like a fisheye/"
-"barrel, negative pinches in like a pincushion; strong positive values fade "
-"out the corners (-1 to 1)"
-msgstr ""
+msgid "Pulsing Border"
+msgstr "Bordure pulsante"
 
 #: po/paper-catalog.js:351
-msgid "Radius"
-msgstr "Rayon"
+msgid "Purple"
+msgstr "Violet"
 
 #: po/paper-catalog.js:352
-msgid "Radius of the ring shape (0 to 1)"
+msgid "R-channel dispersion (no limits, recommended -1 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:353
-msgid ""
-"Random variation in shape opacity, 0 = opaque, higher = semi-transparent (0 "
-"to 1)"
-msgstr ""
+msgid "Radial"
+msgstr "Radial"
 
 #: po/paper-catalog.js:354
 msgid ""
-"Random variation in shape size, 0 = uniform, higher = random up to base size "
-"(0 to 1)"
+"Radial distortion frequency, needs distortion > 0 (min 0, recommended 0 to "
+"40)"
 msgstr ""
 
 #: po/paper-catalog.js:355
-msgid ""
-"Reduces the spread in a circular zone at the centre; 0 keeps it full to the "
-"centre, needs spread > 0 (0 to 1)"
+msgid "Radial distortion offset, needs distortion > 0 (-1 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:356
-msgid ""
-"Reduces the spread toward the edges; 0 keeps it full to the edges, 1 "
-"restores the original image there, needs spread > 0 (0 to 1)"
-msgstr ""
+msgid "Radius"
+msgstr "Rayon"
 
 #: po/paper-catalog.js:357
-msgid "Repetition"
-msgstr "Répétition"
+msgid "Radius of the ring shape (min 0, recommended 0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:358
-msgid "Retro"
-msgstr "Rétro"
+msgid ""
+"Random variation in shape opacity, 0 = all shapes opaque, higher = semi-"
+"transparent dots (min 0, recommended 0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:359
-msgid "Ride the wave"
-msgstr "Surfer sur la vague"
+msgid ""
+"Random variation in shape size, 0 = uniform size, higher = random value up "
+"to base size (min 0, recommended 0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:360
-msgid "Ring inner fill amount, needs radius > 0 (0 to 4)"
+msgid ""
+"Random variation in shape size, 0 = uniform size, higher = random value up "
+"to base size (no limits, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:361
-msgid "Ripple"
-msgstr "Ondulation"
+msgid ""
+"Reduces the spread along the image edges: 0 = full spread, 1 = original "
+"image at the edges whatever the spread, needs spread > 0 (0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:362
 msgid ""
-"Rotates the color layers around the centre by an angle growing along the "
-"spread; 0 is off, needs spread > 0 (-1 to 1)"
+"Reduces the spread in a circular center zone: 0 = full spread, higher = "
+"layers move closer, creating a focus illusion, needs spread > 0 (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:363
-msgid ""
-"Rotates the colors around the hue wheel, 0 to 1 for a full turn, needs "
-"spread > 0, dispersion > 0"
-msgstr ""
+msgid "Repetition"
+msgstr "Répétition"
 
 #: po/paper-catalog.js:364
+msgid "Retro"
+msgstr "Rétro"
+
+#: po/paper-catalog.js:365
+msgid "Ride the wave"
+msgstr "Surfer sur la vague"
+
+#: po/paper-catalog.js:366
+msgid "Ring inner fill, needs radius > 0 (0 to 2)"
+msgstr ""
+
+#: po/paper-catalog.js:367
+msgid "Ripple"
+msgstr "Ondulation"
+
+#: po/paper-catalog.js:368
+msgid ""
+"Rotates the colors around the hue wheel, 0 to 1 for a full turn, needs "
+"spread > 0, dispersion > 0 (0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:369
 msgid "Roughness"
 msgstr "Rugosité"
 
-#: po/paper-catalog.js:365
+#: po/paper-catalog.js:370
 msgid "Roughness Rows"
 msgstr "Rangées rugueuses"
 
-#: po/paper-catalog.js:366
+#: po/paper-catalog.js:371
 msgid "Roughness Size"
 msgstr "Taille de rugosité"
 
-#: po/paper-catalog.js:367
-msgid "Roughness, falloff between octaves, needs octaveCount > 1 (0.3 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:368
-msgid "Round and square"
-msgstr "Rond et carré"
-
-#: po/paper-catalog.js:369
-msgid "Roundness"
-msgstr "Arrondi"
-
-#: po/paper-catalog.js:370
-msgid ""
-"Scale applied to both grain distortion and grain overlay, needs grainMixer "
-"or grainOverlay > 0 (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:371
-msgid "Scale of the fiber noise, needs fiber > 0 (0 to 1)"
-msgstr ""
-
 #: po/paper-catalog.js:372
-msgid "Scale of the roughness grain, needs roughness > 0 (0 to 1)"
+msgid ""
+"Roughness, falloff between octaves, needs octaveCount > 1 (no limits, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:373
-msgid "Scale of the wrinkle facets, needs wrinkles > 0 (0 to 1)"
-msgstr ""
+msgid "Round and square"
+msgstr "Rond et carré"
 
 #: po/paper-catalog.js:374
-msgid ""
-"Scatters the spread direction with noise; 0 is off, needs spread > 0 (0 to 1)"
+msgid "Round cap at the start of the stroke, 0 = pointed, 1 = round (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:375
-msgid ""
-"Scatters the spread with grain noise, breaking up the edges of the color "
-"layers, needs spread > 0 (0 to 1)"
-msgstr ""
+msgid "Roundness"
+msgstr "Arrondi"
 
 #: po/paper-catalog.js:376
+msgid ""
+"Scale of both grain distortion and grain overlay, needs grainMixer or "
+"grainOverlay > 0 (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:377
+msgid ""
+"Scale of the fiber noise, needs fiber > 0 (no limits, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:378
+msgid ""
+"Scale of the roughness grain, needs roughness > 0 (no limits, recommended 0 "
+"to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:379
+msgid ""
+"Scale of the wrinkle facets, needs wrinkles > 0 (no limits, recommended 0 to "
+"1)"
+msgstr ""
+
+#: po/paper-catalog.js:380
+msgid ""
+"Scatters the spread with grain noise, breaking up the edges of the colored "
+"layers, needs spread > 0 (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:381
 msgid "Sea"
 msgstr "Mer"
 
-#: po/paper-catalog.js:377
+#: po/paper-catalog.js:382
 msgid ""
 "Secondary foreground color in RGBA (set same as colorFront for classic 2-"
 "color dithering), needs originalColors off"
 msgstr ""
 
-#: po/paper-catalog.js:378
+#: po/paper-catalog.js:383
 msgid "Seed"
 msgstr "Graine"
 
-#: po/paper-catalog.js:379
-msgid "Seed applied to every pattern (0 to 1000)"
+#: po/paper-catalog.js:384
+msgid ""
+"Seed applied to every pattern: crumples, wrinkles, folds, roughness, fiber "
+"and drops (no limits, recommended 0 to 1000)"
 msgstr ""
 
-#: po/paper-catalog.js:380
+#: po/paper-catalog.js:385
 msgid "Sensation"
 msgstr "Sensation"
 
-#: po/paper-catalog.js:381
+#: po/paper-catalog.js:386
 msgid "Sepia"
 msgstr "Sépia"
 
-#: po/paper-catalog.js:382
+#: po/paper-catalog.js:387
+msgid ""
+"Set of irregular folding lines, shaped by a combination of seed and angle "
+"values (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:388
 msgid "Shadows"
 msgstr "Ombres"
 
-#: po/paper-catalog.js:383
+#: po/paper-catalog.js:389
 msgid "Shadows color in RGBA, needs shadows > 0"
 msgstr ""
 
-#: po/paper-catalog.js:384
+#: po/paper-catalog.js:390
 msgid "Shape"
 msgstr "Forme"
 
-#: po/paper-catalog.js:385
+#: po/paper-catalog.js:391
 msgid "Shape Scale"
 msgstr "Échelle de la forme"
 
-#: po/paper-catalog.js:386
+#: po/paper-catalog.js:392
 msgid "Shape fill color in RGBA"
 msgstr ""
 
-#: po/paper-catalog.js:387
+#: po/paper-catalog.js:393
 msgid ""
 "Shape of distortion (1 = prism, 2 = lens, 3 = contour, 4 = cascade, 5 = flat)"
 msgstr ""
 
-#: po/paper-catalog.js:388
+#: po/paper-catalog.js:394
 msgid ""
 "Shape pattern type (1 = simplex, 2 = warp, 3 = dots, 4 = wave, 5 = ripple, 6 "
 "= swirl, 7 = sphere)"
 msgstr ""
 
-#: po/paper-catalog.js:389
+#: po/paper-catalog.js:395
 msgid "Shape stroke color in RGBA, needs strokeWidth > 0"
 msgstr ""
 
-#: po/paper-catalog.js:390
+#: po/paper-catalog.js:396
 msgid "Shape type (0 = circle, 1 = diamond, 2 = square, 3 = triangle)"
 msgstr ""
 
-#: po/paper-catalog.js:391
+#: po/paper-catalog.js:397
 msgid ""
 "Shape type (1 = wave, 2 = dots, 3 = truchet, 4 = corners, 5 = ripple, 6 = "
 "blob, 7 = sphere)"
 msgstr ""
 
-#: po/paper-catalog.js:392
-msgid ""
-"Shapes the spread direction from a straight line (0) to a radial burst out "
-"from the centre (1), needs spread > 0 (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:393
-msgid "Sharpness of the transition between colorMid and colorBack (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:394
-msgid "Shift"
-msgstr "Décalage"
-
-#: po/paper-catalog.js:395
-msgid "Shift Blue"
-msgstr "Décalage du bleu"
-
-#: po/paper-catalog.js:396
-msgid "Shift Red"
-msgstr "Décalage du rouge"
-
-#: po/paper-catalog.js:397
-msgid ""
-"Shifts the colors toward one end of the spread; 0 spaces them evenly, needs "
-"spread > 0, count > 2 (-1 to 1)"
-msgstr ""
-
 #: po/paper-catalog.js:398
 msgid ""
-"Shifts the horizontal folds across the surface, needs folds > 0 (0 to 1)"
+"Sharpness of the transition between colorMid and colorBack (no limits, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:399
-msgid "Shifts the vertical folds across the surface, needs folds > 0 (0 to 1)"
-msgstr ""
+msgid "Shift"
+msgstr "Décalage"
 
 #: po/paper-catalog.js:400
+msgid "Shift Blue"
+msgstr "Décalage du bleu"
+
+#: po/paper-catalog.js:401
+msgid "Shift Red"
+msgstr "Décalage du rouge"
+
+#: po/paper-catalog.js:402
+msgid ""
+"Shifts the horizontal folds across the surface, needs folds > 0 (no limits, "
+"recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:403
+msgid ""
+"Shifts the vertical folds across the surface, needs folds > 0 (no limits, "
+"recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:404
 msgid "Shine"
 msgstr "Brillance"
 
-#: po/paper-catalog.js:401
-msgid "Side blur, 0 for sharp edges (0 to 0.5)"
+#: po/paper-catalog.js:405
+msgid "Side blur, 0 for sharp edges (min 0, recommended 0 to 0.5)"
 msgstr ""
 
-#: po/paper-catalog.js:402
+#: po/paper-catalog.js:406
 msgid "Simplex Noise"
 msgstr "Bruit simplex"
 
-#: po/paper-catalog.js:403
+#: po/paper-catalog.js:407
 msgid "Sine Wave"
 msgstr "Onde sinusoïdale"
 
-#: po/paper-catalog.js:404
+#: po/paper-catalog.js:408
 msgid "Size"
 msgstr "Taille"
 
-#: po/paper-catalog.js:405
+#: po/paper-catalog.js:409
 msgid "Size Range"
 msgstr "Plage de tailles"
 
-#: po/paper-catalog.js:406
-msgid ""
-"Size of grain texture, applied to both grain and overlay, needs grainMixer "
-"or grainOverlay > 0 (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:407
-msgid "Size of smoke shape relative to the image box (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:408
-msgid "Size of the balls (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:409
-msgid ""
-"Size of the circular glow shape in the center, needs midIntensity > 0 (0 to "
-"1)"
-msgstr ""
-
 #: po/paper-catalog.js:410
-msgid "Size of the distortion shape grid (0 to 1)"
+msgid ""
+"Size of smoke shape relative to the image box (no limits, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:411
-msgid "Size of the heated area inside the input shape (0 to 1)"
+msgid "Size of the balls (min 0, recommended 0.01 to 1.25)"
 msgstr ""
 
 #: po/paper-catalog.js:412
-msgid "Size of the heated area outside the input shape (0 to 1)"
+msgid ""
+"Size of the circular glow shape in the center, needs midIntensity > 0 (min "
+"0, recommended 0 to 10)"
 msgstr ""
 
 #: po/paper-catalog.js:413
-msgid "Size of the horizontal folds, needs folds > 0 (0 to 1)"
+msgid "Size of the distortion shape grid (min 0, recommended 0.01 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:414
-msgid "Size of the shape (0 to 3)"
+msgid ""
+"Size of the heated area inside the input shape (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:415
-msgid "Size of the smoke effect, needs smoke > 0 (0 to 1)"
+msgid ""
+"Size of the heated area outside the input shape (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:416
-msgid "Size of the vertical folds, needs folds > 0 (0 to 1)"
+msgid ""
+"Size of the horizontal folds; higher values give fewer and wider folds, "
+"needs folds > 0 (no limits, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:417
-msgid "Skew angle applied to all panes (-1 to 1)"
+msgid "Size of the shape (min 0, recommended 0 to 3)"
 msgstr ""
 
 #: po/paper-catalog.js:418
+msgid "Size of the smoke effect, needs smoke > 0 (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:419
+msgid ""
+"Size of the vertical folds; higher values give fewer and wider folds, needs "
+"folds > 0 (no limits, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:420
+msgid "Skew angle applied to all panes (no limits, recommended -1 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:421
 msgid "Slow-mo"
 msgstr "Ralenti"
 
-#: po/paper-catalog.js:419
+#: po/paper-catalog.js:422
 msgid "Smoke"
 msgstr "Fumée"
 
-#: po/paper-catalog.js:420
+#: po/paper-catalog.js:423
 msgid "Smoke Ring"
 msgstr "Anneau de fumée"
 
-#: po/paper-catalog.js:421
+#: po/paper-catalog.js:424
 msgid "Smoke Size"
 msgstr "Taille de la fumée"
 
-#: po/paper-catalog.js:422
-msgid "Smoke direction in degrees (0 to 360)"
+#: po/paper-catalog.js:425
+msgid "Smoke direction in degrees"
 msgstr ""
 
-#: po/paper-catalog.js:423
+#: po/paper-catalog.js:426
 msgid "Softness"
 msgstr "Douceur"
 
-#: po/paper-catalog.js:424
+#: po/paper-catalog.js:427
 msgid "Solar"
 msgstr "Solaire"
 
-#: po/paper-catalog.js:425
+#: po/paper-catalog.js:428
 msgid "Solid line"
 msgstr "Ligne continue"
 
-#: po/paper-catalog.js:426
-msgid "Space between every two wavy lines (0 to 2)"
+#: po/paper-catalog.js:429
+msgid "Space between every two wavy lines (min 0, recommended 0 to 10)"
 msgstr ""
 
-#: po/paper-catalog.js:427
+#: po/paper-catalog.js:430
 msgid "Spacing"
 msgstr "Espacement"
 
-#: po/paper-catalog.js:428
+#: po/paper-catalog.js:431
 msgid "Spacing falloff simulating perspective, 0 = flat spiral (0 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:429
+#: po/paper-catalog.js:432
+msgid ""
+"Speckle visibility; unlike other patterns it darkens the image instead of "
+"adding a colorShadow shape (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:433
 msgid "Spiral"
 msgstr "Spirale"
 
-#: po/paper-catalog.js:430
+#: po/paper-catalog.js:434
 msgid "Spot Size"
 msgstr "Taille des taches"
 
-#: po/paper-catalog.js:431
+#: po/paper-catalog.js:435
 msgid "Spots"
 msgstr "Taches"
 
-#: po/paper-catalog.js:432
+#: po/paper-catalog.js:436
 msgid "Spotty"
 msgstr "Tacheté"
 
-#: po/paper-catalog.js:433
+#: po/paper-catalog.js:437
 msgid "Spread"
 msgstr "Étendue"
 
-#: po/paper-catalog.js:434
+#: po/paper-catalog.js:438
+msgid ""
+"Spread direction: 0 = straight line along angle, 1 = radial burst from the "
+"center, needs spread > 0 (no limits, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:439
 msgid "Spreading"
 msgstr "Diffusion"
 
-#: po/paper-catalog.js:435
+#: po/paper-catalog.js:440
 msgid ""
-"Squeezes pixels outside the inscribed circle inward so the outline becomes a "
-"circle; also turns the spread radial and damps it near the rim; 0 is off, 1 "
-"is full (0 to 1)"
+"Squeezes pixels outside the circle inward: 0 = off, 1 = exact circular image "
+"at any lensBulge; near the rim it also makes the spread radial and damps it, "
+"keeping the edge clean (no limits, recommended 0 to 1)"
 msgstr ""
 
-#: po/paper-catalog.js:436
+#: po/paper-catalog.js:441
 msgid "Static Mesh Gradient"
 msgstr "Dégradé maillé statique"
 
-#: po/paper-catalog.js:437
+#: po/paper-catalog.js:442
 msgid "Static Radial Gradient"
 msgstr "Dégradé radial statique"
 
-#: po/paper-catalog.js:438
+#: po/paper-catalog.js:443
 msgid "Steps Per Color"
 msgstr "Paliers par couleur"
 
-#: po/paper-catalog.js:439
-msgid ""
-"Straight vertical and horizontal fold lines producing ridges and valleys (0 "
-"to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:440
-msgid "Streaming"
-msgstr "Écoulement"
-
-#: po/paper-catalog.js:441
-msgid "Strength of grain affecting dot size (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:442
-msgid "Strength of grain distortion applied to shape edges (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:443
-msgid ""
-"Strength of grain distortion applied to shape edges, needs distortion > 0 (0 "
-"to 1)"
-msgstr ""
-
 #: po/paper-catalog.js:444
-msgid "Strength of grain overlay on final output (0 to 1)"
+msgid ""
+"Straight vertical and horizontal fold lines producing ridges and valleys, "
+"depending on the angle value (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:445
-msgid "Strength of noise distortion, needs noiseFrequency > 0 (0 to 1)"
-msgstr ""
+msgid "Streaming"
+msgstr "Écoulement"
 
 #: po/paper-catalog.js:446
-msgid "Strength of noise-based distortion (0 to 1)"
+msgid ""
+"Strength of grain distortion applied to shape edges (min 0, recommended 0 to "
+"1)"
 msgstr ""
 
 #: po/paper-catalog.js:447
-msgid "Strength of noise-driven displacement of cell centers (0 to 0.5)"
+msgid ""
+"Strength of grain distortion applied to the shapes’ edges (min 0, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:448
-msgid "Strength of radial distortion (0 to 1)"
+msgid ""
+"Strength of grain distortion applied to the shapes’ edges, needs distortion "
+"> 0 (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:449
-msgid "Strength of sine wave distortion along X axis (0 to 1)"
+msgid "Strength of grain disturbing dots shape (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:450
-msgid "Strength of sine wave distortion along Y axis (0 to 1)"
+msgid "Strength of noise distortion, needs noiseFrequency > 0 (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:451
-msgid ""
-"Strength of smooth noise applied to both dot positions and color sampling, "
-"positions only with sharp type (0 to 1)"
+msgid "Strength of noise-based distortion (min 0, recommended 0 to 2)"
 msgstr ""
 
 #: po/paper-catalog.js:452
-msgid ""
-"Strength of the bloom/overlay effect, 0 = alpha blend, 1 = additive blend (0 "
-"to 1)"
+msgid "Strength of noise-driven displacement of cell centers (0 to 0.5)"
 msgstr ""
 
 #: po/paper-catalog.js:453
-msgid ""
-"Strength of the color split; how far the color layers are pushed apart; 0 is "
-"off (0 to 1)"
+msgid "Strength of radial distortion (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:454
-msgid "Strength of the distortion on the shape edges (0 to 1)"
+msgid ""
+"Strength of sine wave distortion along X axis (no limits, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:455
 msgid ""
-"Strength of the radial inner shadow inside cells, needs colorGlow alpha > 0 "
-"(0 to 1)"
+"Strength of sine wave distortion along Y axis (no limits, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:456
-msgid "Strength of the swirl distortion, needs swirlIterations > 1 (0 to 1)"
+msgid "Strength of the bloom/overlay effect (no limits, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:457
+msgid "Strength of the distortion on the shape edges (0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:458
+msgid ""
+"Strength of the radial inner shadow inside cells, needs colorGlow alpha > 0 "
+"(min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:459
+msgid ""
+"Strength of the swirl distortion, needs swirlIterations > 1 (min 0, "
+"recommended 0 to 2)"
+msgstr ""
+
+#: po/paper-catalog.js:460
 msgid "Stretch"
 msgstr "Étirement"
 
-#: po/paper-catalog.js:458
+#: po/paper-catalog.js:461
 msgid "Stripes"
 msgstr "Rayures"
 
-#: po/paper-catalog.js:459
+#: po/paper-catalog.js:462
 msgid "Stroke Cap"
 msgstr "Extrémité du trait"
 
-#: po/paper-catalog.js:460
+#: po/paper-catalog.js:463
 msgid "Stroke Taper"
 msgstr "Effilement du trait"
 
-#: po/paper-catalog.js:461
+#: po/paper-catalog.js:464
 msgid "Stroke Width"
 msgstr "Épaisseur du trait"
 
-#: po/paper-catalog.js:462
+#: po/paper-catalog.js:465
 msgid "Sunset"
 msgstr "Coucher de soleil"
 
-#: po/paper-catalog.js:463
+#: po/paper-catalog.js:466
 msgid "Swirl"
 msgstr "Tourbillon"
 
-#: po/paper-catalog.js:464
+#: po/paper-catalog.js:467
 msgid "Swirl Iterations"
 msgstr "Itérations du tourbillon"
 
-#: po/paper-catalog.js:465
+#: po/paper-catalog.js:468
 msgid "Tangled up"
 msgstr "Enchevêtrement"
 
-#: po/paper-catalog.js:466
-msgid ""
-"Texture shift in direction opposite to the grid, needs distortion > 0 (-1 to "
-"1)"
-msgstr ""
-
-#: po/paper-catalog.js:467
-msgid "The length of the rays, higher = more spots/shorter rays (0 to 1)"
-msgstr ""
-
-#: po/paper-catalog.js:468
-msgid "The number of rays (0 to 1)"
-msgstr ""
-
 #: po/paper-catalog.js:469
+msgid ""
+"Texture shift in direction opposite to the grid, needs distortion > 0 (no "
+"limits, recommended -1 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:470
 msgid "Thickness"
 msgstr "Épaisseur"
 
-#: po/paper-catalog.js:470
-msgid "Thickness of individual color spots (0 to 1)"
-msgstr ""
-
 #: po/paper-catalog.js:471
-msgid "Thickness of spiral curve (0 to 1)"
+msgid ""
+"Thickness of individual color spots, amplified by softness (min 0, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:472
-msgid "Thickness of the ring shape (0.01 to 1)"
+msgid "Thickness of spiral curve (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:473
-msgid ""
-"Thin strokes along distortion shape, useful for antialiasing on small grid "
-"(0 to 1)"
+msgid "Thickness of the ring shape (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:474
-msgid "Transparency near central axis (0 to 1)"
+msgid ""
+"Thin strokes along distortion shape; useful for antialiasing on the small "
+"grid (0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:475
-msgid "Transparency near viewer (0 to 1)"
+msgid "Transparency near central axis (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:476
+msgid "Transparency near viewer (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:477
 msgid "Tree line"
 msgstr "Ligne d’arbres"
 
-#: po/paper-catalog.js:477
+#: po/paper-catalog.js:478
 msgid "Triangles"
 msgstr "Triangles"
 
-#: po/paper-catalog.js:478
+#: po/paper-catalog.js:479
 msgid "Truchet"
 msgstr "Truchet"
 
-#: po/paper-catalog.js:479
+#: po/paper-catalog.js:480
 msgid "Twist"
 msgstr "Torsion"
 
-#: po/paper-catalog.js:480
+#: po/paper-catalog.js:481
 msgid "Type"
 msgstr "Type"
 
-#: po/paper-catalog.js:481
-msgid "Use sampled image's original colors instead of colorFront"
-msgstr ""
-
 #: po/paper-catalog.js:482
-msgid "Use the original colors of the image instead of the color palette"
+msgid ""
+"Uniform black flood applied to all dots, needs colorK alpha > 0 (no limits, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:483
 msgid ""
-"Vertical offset of smoke inside the shape, needs innerGlow > 0 (-1 to 1)"
+"Uniform cyan flood applied to all dots, needs colorC alpha > 0 (no limits, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:484
-msgid "Vintage"
-msgstr "Vintage"
+msgid ""
+"Uniform magenta flood applied to all dots, needs colorM alpha > 0 (no "
+"limits, recommended 0 to 1)"
+msgstr ""
 
 #: po/paper-catalog.js:485
-msgid "Visibility of smoke shape inside the input shape (0 to 1)"
+msgid ""
+"Uniform yellow flood applied to all dots, needs colorY alpha > 0 (no limits, "
+"recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:486
-msgid "Visibility of smoke shape outside the input shape (0 to 1)"
+msgid "Use sampled image's original colors instead of colorFront"
 msgstr ""
 
 #: po/paper-catalog.js:487
-msgid ""
-"Visibility of the speckle pattern, darkens the image instead of coloring it "
-"(0 to 1)"
+msgid "Use the original colors of the image instead of the color palette"
 msgstr ""
 
 #: po/paper-catalog.js:488
-msgid "Visibility/strength of the rays (0 to 1)"
+msgid ""
+"Vertical offset of smoke inside the shape, needs innerGlow > 0 (no limits, "
+"recommended -1 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:489
-msgid "Voronoi"
-msgstr "Voronoï"
+msgid "Vintage"
+msgstr "Vintage"
 
 #: po/paper-catalog.js:490
-msgid "Vortex power, 0 = straight sectoral shapes (0 to 1)"
+msgid ""
+"Visibility of smoke shape inside the input shape, shape defined by alpha "
+"channel (min 0, recommended 0 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:491
+msgid ""
+"Visibility of smoke shape out of the input shape, shape defined by alpha "
+"channel (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:492
+msgid "Visibility/strength of the rays (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:493
+msgid "Voronoi"
+msgstr "Voronoï"
+
+#: po/paper-catalog.js:494
+msgid "Vortex power, 0 = straight sectoral shapes (min 0, recommended 0 to 1)"
+msgstr ""
+
+#: po/paper-catalog.js:495
 msgid "Wallpaper"
 msgstr "Fond d’écran"
 
-#: po/paper-catalog.js:492
+#: po/paper-catalog.js:496
 msgid "Warp"
 msgstr "Déformation"
 
-#: po/paper-catalog.js:493
+#: po/paper-catalog.js:497
 msgid "Water"
 msgstr "Eau"
 
-#: po/paper-catalog.js:494
+#: po/paper-catalog.js:498
 msgid "Wave"
 msgstr "Onde"
 
-#: po/paper-catalog.js:495
+#: po/paper-catalog.js:499
 msgid "Wave X"
 msgstr "Onde X"
 
-#: po/paper-catalog.js:496
+#: po/paper-catalog.js:500
 msgid "Wave XShift"
 msgstr "Décalage de l’onde X"
 
-#: po/paper-catalog.js:497
+#: po/paper-catalog.js:501
 msgid "Wave Y"
 msgstr "Onde Y"
 
-#: po/paper-catalog.js:498
+#: po/paper-catalog.js:502
 msgid "Wave YShift"
 msgstr "Décalage de l’onde Y"
 
-#: po/paper-catalog.js:499
-msgid "Wave amplitude, at frequency = 0 it only shifts the lines (0 to 1)"
+#: po/paper-catalog.js:503
+msgid ""
+"Wave amplitude, at frequency = 0 it only shifts the lines (no limits, "
+"recommended 0 to 10)"
 msgstr ""
 
-#: po/paper-catalog.js:500
-msgid "Wave frequency, needs amplitude > 0 (0 to 2)"
+#: po/paper-catalog.js:504
+msgid "Wave frequency, needs amplitude > 0 (min 0, recommended 0 to 2)"
 msgstr ""
 
-#: po/paper-catalog.js:501
+#: po/paper-catalog.js:505
 msgid "Waves"
 msgstr "Vagues"
 
-#: po/paper-catalog.js:502
-msgid "Width of the border/gap between cells (0 to 0.1)"
-msgstr ""
-
-#: po/paper-catalog.js:503
-msgid "Worms"
-msgstr "Vers"
-
-#: po/paper-catalog.js:504
-msgid "Wrinkle Size"
-msgstr "Taille des rides"
-
-#: po/paper-catalog.js:505
-msgid "Wrinkles"
-msgstr "Rides"
-
 #: po/paper-catalog.js:506
-msgid "Yellow ink color in RGBA"
+msgid ""
+"Where dispersion applies: 0 = whole image, -1 = soft circular center zone "
+"only, 1 = edges only, needs spread > 0, dispersion > 0 (no limits, "
+"recommended -1 to 1)"
 msgstr ""
 
 #: po/paper-catalog.js:507
-msgid "Zoom level of the base pattern (0 to 1)"
+msgid "Width of the border/gap between cells (min 0, recommended 0 to 0.1)"
 msgstr ""
 
 #: po/paper-catalog.js:508
+msgid "Worms"
+msgstr "Vers"
+
+#: po/paper-catalog.js:509
+msgid "Wrinkle Size"
+msgstr "Taille des rides"
+
+#: po/paper-catalog.js:510
+msgid "Wrinkles"
+msgstr "Rides"
+
+#: po/paper-catalog.js:511
+msgid "Yellow ink color in RGBA"
+msgstr ""
+
+#: po/paper-catalog.js:512
+msgid "Zoom level of the base pattern (min 0, recommended 0 to 2)"
+msgstr ""
+
+#: po/paper-catalog.js:513
 msgid "auto"
 msgstr "auto"
 
-#: po/paper-catalog.js:509
+#: po/paper-catalog.js:514
 msgid "blob"
 msgstr "masse"
 
-#: po/paper-catalog.js:510
+#: po/paper-catalog.js:515
 msgid "cascade"
 msgstr "cascade"
 
-#: po/paper-catalog.js:511
+#: po/paper-catalog.js:516
 msgid "checks"
 msgstr "damier"
 
-#: po/paper-catalog.js:512
+#: po/paper-catalog.js:517
 msgid "circle"
 msgstr "cercle"
 
-#: po/paper-catalog.js:513
+#: po/paper-catalog.js:518
 msgid "classic"
 msgstr "classique"
 
-#: po/paper-catalog.js:514
+#: po/paper-catalog.js:519
 msgid "contain"
 msgstr "contenir"
 
-#: po/paper-catalog.js:515
+#: po/paper-catalog.js:520
 msgid "contour"
 msgstr "contour"
 
-#: po/paper-catalog.js:516
+#: po/paper-catalog.js:521
 msgid "corners"
 msgstr "coins"
 
-#: po/paper-catalog.js:517
+#: po/paper-catalog.js:522
 msgid "cover"
 msgstr "couvrir"
 
-#: po/paper-catalog.js:518
+#: po/paper-catalog.js:523
 msgid "daisy"
 msgstr "marguerite"
 
-#: po/paper-catalog.js:519
+#: po/paper-catalog.js:524
 msgid "diamond"
 msgstr "losange"
 
-#: po/paper-catalog.js:520
+#: po/paper-catalog.js:525
 msgid "dots"
 msgstr "points"
 
-#: po/paper-catalog.js:521
+#: po/paper-catalog.js:526
 msgid "edge"
 msgstr "bord"
 
-#: po/paper-catalog.js:522
+#: po/paper-catalog.js:527
 msgid "flat"
 msgstr "plat"
 
-#: po/paper-catalog.js:523
+#: po/paper-catalog.js:528
 msgid "gooey"
 msgstr "visqueux"
 
-#: po/paper-catalog.js:524
+#: po/paper-catalog.js:529
 msgid "hex"
 msgstr "hexagonal"
 
-#: po/paper-catalog.js:525
+#: po/paper-catalog.js:530
 msgid "holes"
 msgstr "trous"
 
-#: po/paper-catalog.js:526
+#: po/paper-catalog.js:531
 msgid "ink"
 msgstr "encre"
 
-#: po/paper-catalog.js:527
+#: po/paper-catalog.js:532
 msgid "lens"
 msgstr "lentille"
 
-#: po/paper-catalog.js:528
+#: po/paper-catalog.js:533
 msgid "lines"
 msgstr "lignes"
 
-#: po/paper-catalog.js:529
+#: po/paper-catalog.js:534
 msgid "linesIrregular"
 msgstr "lignes irrégulières"
 
-#: po/paper-catalog.js:530
+#: po/paper-catalog.js:535
 msgid "metaballs"
 msgstr "métaballes"
 
-#: po/paper-catalog.js:531
+#: po/paper-catalog.js:536
 msgid "none"
 msgstr "aucun"
 
-#: po/paper-catalog.js:532
+#: po/paper-catalog.js:537
 msgid "pattern"
 msgstr "motif"
 
-#: po/paper-catalog.js:533
+#: po/paper-catalog.js:538
 msgid "prism"
 msgstr "prisme"
 
-#: po/paper-catalog.js:534
+#: po/paper-catalog.js:539
 msgid "random"
 msgstr "aléatoire"
 
-#: po/paper-catalog.js:535
+#: po/paper-catalog.js:540
 msgid "ripple"
 msgstr "ondulation"
 
-#: po/paper-catalog.js:536
+#: po/paper-catalog.js:541
 msgid "sharp"
 msgstr "net"
 
-#: po/paper-catalog.js:537
+#: po/paper-catalog.js:542
 msgid "simplex"
 msgstr "simplex"
 
-#: po/paper-catalog.js:538
+#: po/paper-catalog.js:543
 msgid "soft"
 msgstr "doux"
 
-#: po/paper-catalog.js:539
+#: po/paper-catalog.js:544
 msgid "sphere"
 msgstr "sphère"
 
-#: po/paper-catalog.js:540
+#: po/paper-catalog.js:545
 msgid "square"
 msgstr "carré"
 
-#: po/paper-catalog.js:541
+#: po/paper-catalog.js:546
 msgid "stripes"
 msgstr "rayures"
 
-#: po/paper-catalog.js:542
+#: po/paper-catalog.js:547
 msgid "swirl"
 msgstr "tourbillon"
 
-#: po/paper-catalog.js:543
+#: po/paper-catalog.js:548
 msgid "triangle"
 msgstr "triangle"
 
-#: po/paper-catalog.js:544
+#: po/paper-catalog.js:549
 msgid "truchet"
 msgstr "truchet"
 
-#: po/paper-catalog.js:545
+#: po/paper-catalog.js:550
 msgid "warp"
 msgstr "déformation"
 
-#: po/paper-catalog.js:546
+#: po/paper-catalog.js:551
 msgid "wave"
 msgstr "onde"
 
-#: po/paper-catalog.js:547
+#: po/paper-catalog.js:552
 msgid "zigzag"
 msgstr "zigzag"
 
@@ -2412,47 +2532,47 @@ msgstr "Braise"
 msgid "Warm color with a darker heart."
 msgstr "Des couleurs chaudes au cœur sombre."
 
-#: src/catalog.js:88
+#: src/catalog.js:92
 msgid "Scale"
 msgstr "Échelle"
 
-#: src/catalog.js:89
+#: src/catalog.js:99
 msgid "Rotation"
 msgstr "Rotation"
 
-#: src/catalog.js:90
+#: src/catalog.js:105
 msgid "Offset X"
 msgstr "Décalage X"
 
-#: src/catalog.js:91
+#: src/catalog.js:111
 msgid "Offset Y"
 msgstr "Décalage Y"
 
-#: src/catalog.js:92
+#: src/catalog.js:115
 msgid "Origin X"
 msgstr "Origine X"
 
-#: src/catalog.js:93
+#: src/catalog.js:116
 msgid "Origin Y"
 msgstr "Origine Y"
 
-#: src/catalog.js:94
+#: src/catalog.js:117
 msgid "World width"
 msgstr "Largeur du monde"
 
-#: src/catalog.js:95
+#: src/catalog.js:118
 msgid "World height"
 msgstr "Hauteur du monde"
 
-#: src/catalog.js:96
+#: src/catalog.js:119
 msgid "Speed"
 msgstr "Vitesse"
 
-#: src/catalog.js:97
+#: src/catalog.js:120
 msgid "Frame (ms)"
 msgstr "Image (ms)"
 
-#: src/catalog.js:431
+#: src/catalog.js:488
 msgid "Choose a wallpaper size up to 8K."
 msgstr "Choisissez une taille de fond d’écran jusqu’à 8K."
 
@@ -2530,89 +2650,89 @@ msgstr "Rendu de l’image"
 msgid "Playing"
 msgstr "Lecture en cours"
 
-#: src/editor.js:88
+#: src/editor.js:94
 msgid "Shader settings"
 msgstr "Paramètres du shader"
 
-#: src/editor.js:92
+#: src/editor.js:98
 msgid "Fit"
 msgstr "Ajustement"
 
-#: src/editor.js:106
+#: src/editor.js:112
 msgid "A world size of 0 follows the canvas."
 msgstr "Une taille de monde de 0 suit le canevas."
 
-#: src/editor.js:111
+#: src/editor.js:117
 msgid "Position & size"
 msgstr "Position et taille"
 
-#: src/editor.js:121
+#: src/editor.js:127
 msgid "Negative speed plays in reverse. Set speed to 0 to hold an exact frame."
 msgstr ""
 "Une vitesse négative inverse la lecture. Réglez-la sur 0 pour figer une "
 "image précise."
 
-#: src/editor.js:126
+#: src/editor.js:132
 msgid "Animation"
 msgstr "Animation"
 
-#: src/editor.js:222 src/editor.js:226
+#: src/editor.js:265 src/editor.js:269
 msgid "Choose color"
 msgstr "Choisir une couleur"
 
-#: src/editor.js:233
+#: src/editor.js:276
 msgid "Hex, RGB, or HSL color, with optional opacity"
 msgstr "Couleur hexadécimale, RGB ou HSL, avec opacité facultative"
 
-#: src/editor.js:289
+#: src/editor.js:332
 msgid "Colors"
 msgstr "Couleurs"
 
-#: src/editor.js:300
+#: src/editor.js:343
 msgid "Number of colors (1–{limit})"
 msgstr "Nombre de couleurs (1–{limit})"
 
-#: src/editor.js:313
+#: src/editor.js:356
 msgid "Move color up"
 msgstr "Monter la couleur"
 
-#: src/editor.js:317
+#: src/editor.js:360
 msgid "Move color down"
 msgstr "Descendre la couleur"
 
-#: src/editor.js:353
+#: src/editor.js:396
 msgid "Source image"
 msgstr "Image source"
 
-#: src/editor.js:356
+#: src/editor.js:399
 msgid "Built-in sample"
 msgstr "Exemple intégré"
 
-#: src/editor.js:358
+#: src/editor.js:401
 msgid "Local image"
 msgstr "Image locale"
 
-#: src/editor.js:359
+#: src/editor.js:402
 msgid "No image (procedural shape)"
 msgstr "Sans image (forme procédurale)"
 
-#: src/editor.js:363
+#: src/editor.js:406
 msgid "Choose Image…"
 msgstr "Choisir une image…"
 
-#: src/editor.js:368
+#: src/editor.js:411
 msgid "Choose Shader Image"
 msgstr "Choisir l’image du shader"
 
-#: src/editor.js:369
+#: src/editor.js:412
 msgid "Images"
 msgstr "Images"
 
-#: src/editor.js:391
+#: src/editor.js:434
 msgid "Remove image"
 msgstr "Retirer l’image"
 
-#: src/editor.js:399
+#: src/editor.js:442
 msgid "Use Sample"
 msgstr "Utiliser l’exemple"
 
@@ -2842,15 +2962,15 @@ msgstr "Enregistrer"
 msgid "_Name"
 msgstr "_Nom"
 
-#: src/saved-presets.js:11
+#: src/saved-presets.js:11 src/saved-presets.js:22
 msgid "Invalid saved preset."
 msgstr "Préréglage enregistré non valide."
 
-#: src/saved-presets.js:20
+#: src/saved-presets.js:25
 msgid "Enter a name between 1 and 80 characters."
 msgstr "Saisissez un nom de 1 à 80 caractères."
 
-#: src/saved-presets.js:30
+#: src/saved-presets.js:36
 msgid ""
 "A preset with this name already exists for this shader. Choose another name."
 msgstr ""
@@ -3006,7 +3126,7 @@ msgstr "Copier les paramètres…"
 msgid "Reset Changes"
 msgstr "Réinitialiser les modifications"
 
-#: src/window.js:235 src/window.js:1026
+#: src/window.js:235 src/window.js:1030
 msgid "Add to favorites"
 msgstr "Ajouter aux favoris"
 
@@ -3014,11 +3134,11 @@ msgstr "Ajouter aux favoris"
 msgid "Preview unavailable"
 msgstr "Aperçu indisponible"
 
-#: src/window.js:270 src/window.js:1223
+#: src/window.js:270 src/window.js:1227
 msgid "Play preview"
 msgstr "Lire l’aperçu"
 
-#: src/window.js:270 src/window.js:1223
+#: src/window.js:270 src/window.js:1227
 msgid "Pause preview"
 msgstr "Mettre l’aperçu en pause"
 
@@ -3042,11 +3162,11 @@ msgstr "Favoris"
 msgid "Recent"
 msgstr "Récents"
 
-#: src/window.js:433 src/window.js:1063
+#: src/window.js:433 src/window.js:1067
 msgid "No wallpapers found"
 msgstr "Aucun fond d’écran trouvé"
 
-#: src/window.js:438 src/window.js:1070
+#: src/window.js:438 src/window.js:1074
 msgid "Try a different search or collection."
 msgstr "Essayez une autre recherche ou collection."
 
@@ -3062,7 +3182,7 @@ msgstr "Personnaliser"
 msgid "Desktop"
 msgstr "Bureau"
 
-#: src/window.js:484 src/window.js:723 src/window.js:1333
+#: src/window.js:484 src/window.js:723 src/window.js:1337
 msgid "Set as Wallpaper"
 msgstr "Définir comme fond d’écran"
 
@@ -3074,7 +3194,7 @@ msgstr "Appliquer cette image au bureau GNOME"
 msgid "Choose wallpaper destination"
 msgstr "Choisir la destination du fond d’écran"
 
-#: src/window.js:495 src/window.js:516 src/window.js:858
+#: src/window.js:495 src/window.js:516 src/window.js:862
 msgid "Wallpaper Settings"
 msgstr "Paramètres du fond d’écran"
 
@@ -3266,107 +3386,107 @@ msgstr "« {name} » enregistré"
 msgid "Wait for the current image to finish rendering."
 msgstr "Attendez la fin du rendu de l’image en cours."
 
-#: src/window.js:855
+#: src/window.js:859
 msgid "Import Paper Settings"
 msgstr "Importer des paramètres Paper"
 
-#: src/window.js:857
+#: src/window.js:861
 msgid "Paper Code"
 msgstr "Code Paper"
 
-#: src/window.js:988
+#: src/window.js:992
 msgid "Custom"
 msgstr "Personnalisé"
 
-#: src/window.js:1026
+#: src/window.js:1030
 msgid "Remove from favorites"
 msgstr "Retirer des favoris"
 
-#: src/window.js:1060
+#: src/window.js:1064
 msgid "No favorites yet"
 msgstr "Aucun favori pour le moment"
 
-#: src/window.js:1062
+#: src/window.js:1066
 msgid "No recent presets yet"
 msgstr "Aucun préréglage récent"
 
-#: src/window.js:1067
+#: src/window.js:1071
 msgid "Star a preset to keep it here."
 msgstr "Ajoutez une étoile à un préréglage pour le conserver ici."
 
-#: src/window.js:1069
+#: src/window.js:1073
 msgid "Applied desktop and Kitty presets appear here."
 msgstr "Les préréglages appliqués au bureau et à Kitty apparaissent ici."
 
-#: src/window.js:1111
+#: src/window.js:1115
 msgid "Applied to Kitty"
 msgstr "Appliqué à Kitty"
 
-#: src/window.js:1211
+#: src/window.js:1215
 msgid "Wallpaper changes reset"
 msgstr "Modifications du fond d’écran réinitialisées"
 
-#: src/window.js:1315
+#: src/window.js:1319
 msgid "Rendering…"
 msgstr "Rendu en cours…"
 
-#: src/window.js:1365
+#: src/window.js:1376
 msgid "Wallpaper applied, but the preset could not be saved: {error}"
 msgstr ""
 "Le fond d’écran a été appliqué, mais le préréglage n’a pas pu être "
 "enregistré : {error}"
 
-#: src/window.js:1399
+#: src/window.js:1410
 msgid "{name} set as wallpaper"
 msgstr "{name} défini comme fond d’écran"
 
-#: src/window.js:1402 src/window.js:1481
+#: src/window.js:1413 src/window.js:1492
 msgid "Undo"
 msgstr "Annuler"
 
-#: src/window.js:1426
+#: src/window.js:1437
 msgid "Kitty background saved. Reload Kitty settings if needed."
 msgstr ""
 "Arrière-plan Kitty enregistré. Rechargez les paramètres Kitty si nécessaire."
 
-#: src/window.js:1441
+#: src/window.js:1452
 msgid "Kitty background restored. Reload Kitty settings if needed."
 msgstr ""
 "Arrière-plan Kitty restauré. Rechargez les paramètres Kitty si nécessaire."
 
-#: src/window.js:1454
+#: src/window.js:1465
 msgid "Starting…"
 msgstr "Démarrage…"
 
-#: src/window.js:1480
+#: src/window.js:1491
 msgid "Animated wallpaper requested"
 msgstr "Fond d’écran animé demandé"
 
-#: src/window.js:1502
+#: src/window.js:1513
 msgid "Log Out to Finish Update"
 msgstr "Se déconnecter pour terminer la mise à jour"
 
-#: src/window.js:1503
+#: src/window.js:1514
 msgid "Log Out to Finish Setup"
 msgstr "Se déconnecter pour terminer la configuration"
 
-#: src/window.js:1512
+#: src/window.js:1523
 msgid "Got It"
 msgstr "Compris"
 
-#: src/window.js:1518
+#: src/window.js:1529
 msgid "Export Wallpaper"
 msgstr "Exporter le fond d’écran"
 
-#: src/window.js:1521
+#: src/window.js:1532
 msgid "PNG images"
 msgstr "Images PNG"
 
-#: src/window.js:1532
+#: src/window.js:1543
 msgid "Wallpaper exported"
 msgstr "Fond d’écran exporté"
 
-#: src/window.js:1550
+#: src/window.js:1561
 msgid "Previous wallpaper restored"
 msgstr "Fond d’écran précédent restauré"
 
@@ -3374,11 +3494,11 @@ msgstr "Fond d’écran précédent restauré"
 msgid "Unavailable"
 msgstr "Indisponible"
 
-#: src/renderer/renderer.js:137
+#: src/renderer/renderer.js:133
 msgid "Choose the image again to reload this effect."
 msgstr "Choisissez à nouveau l’image pour recharger cet effet."
 
-#: src/renderer/renderer.js:271
+#: src/renderer/renderer.js:267
 msgid "A render is already in progress."
 msgstr "Un rendu est déjà en cours."
 

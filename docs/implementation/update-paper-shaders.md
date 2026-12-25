@@ -28,9 +28,9 @@ identify the matching release commit from upstream history before generating
 metadata. Confirm that `packages/shaders/package.json` has the target version and
 review `CHANGELOG.md` at that revision as well as the linked `main` version.
 
-Last checked on 2026-09-22: npm's latest release and Wallshader's pin were both
-**0.0.81**, at upstream commit
-`43cd68db79fa0b1759f72ffc941b3238e2a3954c`. No newer published release was available.
+Last checked on 2026-12-25: npm's latest release and Wallshader's pin were both
+**0.0.84**, at upstream commit
+`0b37965274993bdc37217cdb70bbbed6360a3b40`. No newer published release was available.
 Repeat the check for each update; this is a historical record.
 
 ## Review what the release changes

@@ -135,10 +135,12 @@ the overview, where GNOME's background actors present the wallpaper surface.
 
 `paper-catalog.js` contains generated metadata for 30 shaders, 124 upstream presets,
 and 282 shader-specific fields. `scripts/sync-paper.js` reads a matching upstream
-checkout's static preset declarations, uniform mappings, enum exports, and range
-annotations. The generated file is committed with the app; React is not needed to
-build or run it. `catalog.js` adds common positioning and animation controls,
-validates values, and preserves the original nine wallpaper defaults.
+checkout's static preset declarations, uniform mappings, enum exports, range
+annotations, and shader parameter definitions (`min`/`max` hard limits and
+`recommendedRange` slider bounds). The generated file is committed with the app;
+React is not needed to build or run it. `catalog.js` adds common positioning and
+animation controls, validates values against hard limits, and preserves the
+original nine wallpaper defaults.
 
 `paper-migration.js` converts legacy Paper Texture parameters before validation
 for persisted state, saved presets, imported settings, and desktop configurations.
@@ -147,8 +149,11 @@ the conversion runs once. It follows upstream's approximate 0.0.81 migration,
 clamps to the new control ranges, and preserves image and composition settings.
 The rewritten shader cannot reproduce the old pixels exactly.
 
-`editor.js` builds native controls from these definitions. Numeric controls share
-a GTK adjustment between their slider and spin button. Variable palettes support
+`editor.js` builds native controls from these definitions. Numeric controls with
+matching hard and recommended limits share a GTK adjustment between their slider
+and spin button; uncapped or extended parameters keep the slider on Paper's
+recommended range while allowing exact numeric inputs and imports up to the hard
+limit. Variable palettes support
 opacity and ordering, while independent colors retain their own shader properties.
 The renderer converts state into the same uniform values as Paper's wrappers,
 including image presence flags, mipmaps, and the library's shared noise texture.

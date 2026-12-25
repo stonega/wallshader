@@ -174,16 +174,22 @@ float4 texture(PaperTextures t, int tex, float2 uv) { return textureGrad(t,tex,u
 `;
 }
 
-export function packPixels(bytes) {
+export function packPixels(bytes, premultiply = false) {
   const pixels = new Uint32Array(bytes.length / 4);
   for (let i = 0; i < pixels.length; i++) {
     const j = i * 4;
-    pixels[i] =
-      (bytes[j] |
-        (bytes[j + 1] << 8) |
-        (bytes[j + 2] << 16) |
-        (bytes[j + 3] << 24)) >>>
-      0;
+    const a = bytes[j + 3];
+    const r =
+      premultiply && a < 255 ? Math.round((bytes[j] * a) / 255) : bytes[j];
+    const g =
+      premultiply && a < 255
+        ? Math.round((bytes[j + 1] * a) / 255)
+        : bytes[j + 1];
+    const b =
+      premultiply && a < 255
+        ? Math.round((bytes[j + 2] * a) / 255)
+        : bytes[j + 2];
+    pixels[i] = (r | (g << 8) | (b << 16) | (a << 24)) >>> 0;
   }
   return pixels;
 }
@@ -209,6 +215,7 @@ export function kittyTextures(uniforms, definition) {
           height: canvas.height,
           pixels: packPixels(
             context.getImageData(0, 0, canvas.width, canvas.height).data,
+            true,
           ),
         });
         if (

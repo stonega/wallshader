@@ -1325,10 +1325,17 @@ export async function run(window) {
   // Adw.Dialog is hosted inside its parent window; snapshot the painted root.
   if (artifacts) await screenshot(window, `${artifacts}/settings-dialog.png`);
   dialog.close();
-  window.editor.numericControls.get('params.grainMixer').spin.set_value(0.55);
+  const grainMixer = window.editor.numericControls.get('params.grainMixer');
+  grainMixer.spin.set_value(2.5);
   assert(
-    window.preset.params.grainMixer === 0.55,
-    'Exact numeric input did not update shader state',
+    window.preset.params.grainMixer === 2.5 &&
+      grainMixer.sliderAdjustment?.value === 1,
+    'Uncapped numeric input did not preserve value beyond recommended slider range',
+  );
+  grainMixer.sliderAdjustment.set_value(0.55);
+  assert(
+    window.preset.params.grainMixer === 0.55 && grainMixer.spin.value === 0.55,
+    'Recommended slider did not update numeric input and shader state',
   );
   window.editor.setColorCount(10);
   assert(window.preset.colors.length === 10, 'Color count did not expand');

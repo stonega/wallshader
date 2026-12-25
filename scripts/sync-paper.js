@@ -4,6 +4,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import * as Paper from '@paper-design/shaders';
 
+const EXPECTED_VERSION = '0.0.84';
 const upstream = Bun.argv[2];
 if (!upstream)
   throw new Error(
@@ -12,9 +13,23 @@ if (!upstream)
 const version = JSON.parse(
   await readFile(resolve(upstream, 'packages/shaders/package.json'), 'utf8'),
 ).version;
-if (version !== '0.0.81')
-  throw new Error(`Expected Paper 0.0.81, found ${version}`);
+if (version !== EXPECTED_VERSION)
+  throw new Error(`Expected Paper ${EXPECTED_VERSION}, found ${version}`);
+const installedVersion = JSON.parse(
+  await readFile(
+    resolve(
+      import.meta.dir,
+      '../node_modules/@paper-design/shaders/package.json',
+    ),
+    'utf8',
+  ),
+).version;
+if (installedVersion !== EXPECTED_VERSION)
+  throw new Error(
+    `Expected installed @paper-design/shaders ${EXPECTED_VERSION}, found ${installedVersion}`,
+  );
 const directory = resolve(upstream, 'packages/shaders-react/src/shaders');
+const defsDirectory = resolve(upstream, 'docs/src/shader-defs');
 const aliases = { 'mesh-gradient': 'mesh', 'simplex-noise': 'simplex' };
 const common = new Set([
   'speed',
@@ -44,6 +59,32 @@ for (const file of (await readdir(directory))
   const shaderSource = await readFile(
     resolve(upstream, `packages/shaders/src/shaders/${slug}.ts`),
     'utf8',
+  );
+  const defSource = await readFile(
+    resolve(defsDirectory, `${slug}-def.ts`),
+    'utf8',
+  );
+  const defName = /export const (\w+Def)\b/.exec(defSource)?.[1];
+  if (!defName) throw new Error(`Missing shader def export: ${slug}`);
+  const defCode = new Bun.Transpiler({ loader: 'ts' })
+    .transformSync(
+      defSource
+        .replace(/import[\s\S]*?from\s*['"][^'"]+['"];\s*/g, '')
+        .replace(
+          /const defaultParams\s*=\s*[^;]+;/g,
+          'const defaultParams = new Proxy({}, { get: () => 0 });',
+        )
+        .replace(
+          /\.\.\.(?:animatedCommonParams|staticCommonParams|staticImageCommonParams|animatedImageCommonParams)[\s\S]*?(?=\n\s*\],)/g,
+          '',
+        ),
+    )
+    .replace(/\bexport\s+/g, '');
+  const paramDefs = new Map(
+    new Function(`${defCode}; return ${defName};`)().params.map((param) => [
+      param.name,
+      param,
+    ]),
   );
   const componentMatch = /export const (\w+): React\.FC/.exec(source);
   if (!componentMatch) throw new Error(`No component declaration: ${slug}`);
@@ -143,21 +184,48 @@ for (const file of (await readdir(directory))
     const field = { key, label: label(key), type, description };
     if (type === 'enum') field.options = Object.keys(rule.options);
     if (type === 'number') {
-      const range = /(-?\d*\.?\d+)\s+to\s+(-?\d*\.?\d+)/.exec(description);
+      const paramDef = paramDefs.get(key);
       const values = presets
         .map((preset) => preset.params[key])
         .filter((item) => typeof item === 'number');
-      if (!range)
+      const min = typeof paramDef?.min === 'number' ? paramDef.min : undefined;
+      const max = typeof paramDef?.max === 'number' ? paramDef.max : undefined;
+      const recommendedRange = Array.isArray(paramDef?.recommendedRange)
+        ? paramDef.recommendedRange
+        : undefined;
+      if (
+        !paramDef ||
+        (!recommendedRange && (min === undefined || max === undefined))
+      )
         missing.push(`${slug}.${key}: ${description} [presets: ${values}]`);
-      field.min = Math.min(range ? Number(range[1]) : 0, ...values);
-      field.max = Math.max(range ? Number(range[2]) : 1, ...values);
-      field.step =
-        /integer/i.test(description) ||
-        /^(count|bandCount|foldCount|crumpleCount|octaveCount|stepsPerColor|colorSteps|swirlIterations|noiseIterations|spots)$/.test(
-          key,
+      for (const presetValue of values) {
+        if (
+          (min !== undefined && presetValue < min) ||
+          (max !== undefined && presetValue > max)
         )
-          ? 1
-          : 0.01;
+          throw new Error(
+            `Preset value ${presetValue} out of bounds for ${slug}.${key} (${min}..${max})`,
+          );
+      }
+      if (min !== undefined) field.min = min;
+      if (max !== undefined) field.max = max;
+      if (
+        recommendedRange &&
+        (min === undefined ||
+          max === undefined ||
+          recommendedRange[0] !== min ||
+          recommendedRange[1] !== max)
+      )
+        field.recommendedRange = recommendedRange;
+      field.step =
+        typeof paramDef?.step === 'number'
+          ? paramDef.step
+          : /integer/i.test(description) ||
+              /^(count|bandCount|foldCount|crumpleCount|octaveCount|stepsPerColor|colorSteps|swirlIterations|noiseIterations|spots)$/.test(
+                key,
+              )
+            ? 1
+            : 0.01;
       if (value === undefined)
         throw new Error(`Missing default: ${slug}.${key}`);
     }

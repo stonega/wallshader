@@ -1,4 +1,4 @@
-// GLSL operations used by the pinned Paper 0.0.81 sources. In particular, GLSL
+// GLSL operations used by the pinned Paper 0.0.84 sources. In particular, GLSL
 // matrices contain columns and * is matrix multiplication, unlike Slang's *.
 export const kittyCompat = `
 struct mat2 {

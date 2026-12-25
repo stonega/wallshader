@@ -5,6 +5,8 @@ import {
   PRESETS,
   COMMON_FIELDS,
   createPreset,
+  fieldLimits,
+  fieldSliderRange,
   normalizePreset,
   normalizeState,
   fromPaperParams,
@@ -225,7 +227,73 @@ test('legacy Paper Texture migration validates malformed values and retains CSS 
   expect(preset.params.colorPaper).toBe('hsl(200, 40%, 60%)');
   for (const field of SHADERS['paper-texture'].fields) {
     if (field.type !== 'number') continue;
-    expect(preset.params[field.key]).toBeGreaterThanOrEqual(field.min);
-    expect(preset.params[field.key]).toBeLessThanOrEqual(field.max);
+    const limits = fieldLimits(field);
+    expect(preset.params[field.key]).toBeGreaterThanOrEqual(limits.min);
+    expect(preset.params[field.key]).toBeLessThanOrEqual(limits.max);
   }
+});
+
+test('Paper 0.0.84 preserves uncapped and extended parameter ranges while keeping slider bounds', () => {
+  const spiral = fromPaperParams(
+    'paper-spiral',
+    parseSettings('<Spiral strokeTaper={-0.75} noiseFrequency={1.8} />').params,
+  );
+  expect(spiral.params.strokeTaper).toBe(-0.75);
+  expect(spiral.params.noiseFrequency).toBe(1.8);
+  expect(
+    fromPaperParams('paper-spiral', { strokeTaper: -2 }).params.strokeTaper,
+  ).toBe(-1);
+  const strokeTaperField = SHADERS.spiral.fields.find(
+    (field) => field.key === 'strokeTaper',
+  );
+  expect(fieldLimits(strokeTaperField)).toEqual({ min: -1, max: 1 });
+  expect(fieldSliderRange(strokeTaperField)).toEqual({ min: 0, max: 1 });
+
+  const fluted = fromPaperParams(
+    'paper-fluted-glass',
+    parseSettings(
+      '<FlutedGlass size={3.5} angle={-45} grainOverlay={2.25} blur={1.5} />',
+    ).params,
+  );
+  expect(fluted.params.size).toBe(3.5);
+  expect(fluted.params.angle).toBe(-45);
+  expect(fluted.params.grainOverlay).toBe(2.25);
+  expect(fluted.params.blur).toBe(1);
+  const sizeField = SHADERS['fluted-glass'].fields.find(
+    (field) => field.key === 'size',
+  );
+  expect(fieldLimits(sizeField).min).toBe(0);
+  expect(fieldLimits(sizeField).max).toBeGreaterThan(1000);
+  expect(fieldSliderRange(sizeField)).toEqual({ min: 0.01, max: 1 });
+
+  const warp = fromPaperParams(
+    'paper-warp',
+    parseSettings('<Warp proportion={-0.4} softness={1.5} />').params,
+  );
+  expect(warp.params.proportion).toBe(-0.4);
+  expect(warp.params.softness).toBe(1.5);
+
+  const cmyk = fromPaperParams(
+    'paper-halftone-cmyk',
+    parseSettings('<HalftoneCMYK floodC={2.5} floodK={-1.5} />').params,
+  );
+  expect(cmyk.params.floodC).toBe(2.5);
+  expect(cmyk.params.floodK).toBe(-1.5);
+
+  const orbit = fromPaperParams('paper-dot-orbit', {
+    spreading: -1.5,
+    sizeRange: 3,
+  });
+  expect(orbit.params.spreading).toBe(-1.5);
+  expect(orbit.params.sizeRange).toBe(3);
+
+  const border = fromPaperParams('paper-pulsing-border', { spotSize: -0.5 });
+  expect(border.params.spotSize).toBe(-0.5);
+
+  const dithering = fromPaperParams('paper-dithering', { size: 50 });
+  expect(dithering.params.size).toBe(50);
+
+  // Curated Simplex Noise presets halve softness to match 0.0.81 appearance.
+  expect(createPreset('tidal').params.softness).toBe(0.325);
+  expect(createPreset('contour').params.softness).toBe(0.025);
 });

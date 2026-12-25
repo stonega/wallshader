@@ -33,8 +33,12 @@ test('corrupt or old settings recover without invalid shader input', () => {
       aurora: {
         colors: ['red'],
         scale: -2,
+        originX: 5,
         speed: Infinity,
         params: { distortion: 70, grainOverlay: -1 },
+      },
+      'paper-smoke-ring': {
+        params: { innerShape: 70, noiseIterations: 20 },
       },
     },
   });
@@ -43,10 +47,13 @@ test('corrupt or old settings recover without invalid shader input', () => {
     { name: 'Original', preset: createPreset('moss') },
   ]);
   expect(state.presets.aurora.scale).toBe(0.01);
+  expect(state.presets.aurora.originX).toBe(1);
   expect(state.presets.aurora.speed).toBe(0.25);
   expect(state.presets.aurora.colors).toEqual(PRESETS[0].colors);
-  expect(state.presets.aurora.params.distortion).toBe(1);
+  expect(state.presets.aurora.params.distortion).toBe(70);
   expect(state.presets.aurora.params.grainOverlay).toBe(0);
+  expect(state.presets['paper-smoke-ring'].params.innerShape).toBe(2);
+  expect(state.presets['paper-smoke-ring'].params.noiseIterations).toBe(8);
   for (const input of [null, false, 'bad', [], 12])
     expect(normalizeState(input).selected).toBe('aurora');
 });

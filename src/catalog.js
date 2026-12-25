@@ -63,7 +63,7 @@ const CURATED = [
     colors: ['#282D53', '#766DA1', '#C4A5BB', '#EAD7CE'],
     frame: 17600,
     scale: 0.7,
-    params: { softness: 0.05, stepsPerColor: 2 },
+    params: { softness: 0.025, stepsPerColor: 2 },
   },
   {
     id: 'pearl',
@@ -84,11 +84,34 @@ const CURATED = [
   },
 ];
 
+const UNBOUNDED_LIMIT = 1e6;
+
 export const COMMON_FIELDS = [
-  { key: 'scale', label: N_('Scale'), min: 0.01, max: 4, step: 0.01 },
-  { key: 'rotation', label: N_('Rotation'), min: 0, max: 360, step: 0.01 },
-  { key: 'offsetX', label: N_('Offset X'), min: -1, max: 1, step: 0.01 },
-  { key: 'offsetY', label: N_('Offset Y'), min: -1, max: 1, step: 0.01 },
+  {
+    key: 'scale',
+    label: N_('Scale'),
+    min: 0.01,
+    recommendedRange: [0.01, 4],
+    step: 0.01,
+  },
+  {
+    key: 'rotation',
+    label: N_('Rotation'),
+    recommendedRange: [-360, 360],
+    step: 0.01,
+  },
+  {
+    key: 'offsetX',
+    label: N_('Offset X'),
+    recommendedRange: [-1, 1],
+    step: 0.01,
+  },
+  {
+    key: 'offsetY',
+    label: N_('Offset Y'),
+    recommendedRange: [-1, 1],
+    step: 0.01,
+  },
   { key: 'originX', label: N_('Origin X'), min: 0, max: 1, step: 0.01 },
   { key: 'originY', label: N_('Origin Y'), min: 0, max: 1, step: 0.01 },
   { key: 'worldWidth', label: N_('World width'), min: 0, max: 8192, step: 1 },
@@ -116,11 +139,43 @@ export const clamp = (value, fallback, min, max) =>
     ? Math.max(min, Math.min(max, value))
     : fallback;
 
+export function fieldLimits(field) {
+  return {
+    min: field.min ?? -UNBOUNDED_LIMIT,
+    max: field.max ?? UNBOUNDED_LIMIT,
+  };
+}
+
+export function fieldSliderRange(field) {
+  if (field.recommendedRange)
+    return {
+      min: field.recommendedRange[0],
+      max: field.recommendedRange[1],
+    };
+  return fieldLimits(field);
+}
+
 export function commonFields(shader) {
   return COMMON_FIELDS.map((field) => {
     const values = SHADERS[shader].presets
       .map((preset) => preset.params[field.key])
       .filter((value) => typeof value === 'number');
+    if (!values.length) return field;
+    if (field.recommendedRange) {
+      return {
+        ...field,
+        ...(field.min !== undefined
+          ? { min: Math.min(field.min, ...values) }
+          : {}),
+        ...(field.max !== undefined
+          ? { max: Math.max(field.max, ...values) }
+          : {}),
+        recommendedRange: [
+          Math.min(field.recommendedRange[0], ...values),
+          Math.max(field.recommendedRange[1], ...values),
+        ],
+      };
+    }
     return {
       ...field,
       min: Math.min(field.min, ...values),
@@ -162,7 +217,7 @@ export function createPreset(id) {
       grainOverlay: 0.035,
     });
   if (curated && source.shader === 'simplex')
-    Object.assign(params, { stepsPerColor: 1, softness: 0.65 });
+    Object.assign(params, { stepsPerColor: 1, softness: 0.325 });
   if (curated && source.shader === 'swirl')
     Object.assign(params, {
       colorBack: source.colors[0],
@@ -205,11 +260,12 @@ export function normalizePreset(id, input = {}) {
       ? migratePaperTexture(input.params)
       : input.params;
   for (const field of commonFields(base.shader)) {
+    const limits = fieldLimits(field);
     base[field.key] = clamp(
       input[field.key],
       base[field.key],
-      field.min,
-      field.max,
+      limits.min,
+      limits.max,
     );
     if (field.step === 1) base[field.key] = Math.round(base[field.key]);
   }
@@ -230,11 +286,12 @@ export function normalizePreset(id, input = {}) {
     if (field.type === 'boolean' && typeof value === 'boolean')
       base.params[field.key] = value;
     if (field.type === 'number') {
+      const limits = fieldLimits(field);
       base.params[field.key] = clamp(
         value,
         base.params[field.key],
-        field.min,
-        field.max,
+        limits.min,
+        limits.max,
       );
       if (field.step === 1)
         base.params[field.key] = Math.round(base.params[field.key]);

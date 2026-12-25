@@ -13,7 +13,7 @@ import {
   validateDimensions,
 } from '../catalog.js';
 const { ShaderMount } = Paper;
-// Paper 0.0.81 uses smoothstep with equal edges for this hard image frame.
+// Paper 0.0.84 uses smoothstep with equal edges for this hard image frame.
 // GLSL leaves that undefined; Mesa can make the entire image transparent.
 const liquidMetalFragmentShader = Paper.liquidMetalFragmentShader.replace(
   'float frame = getImgFrame(v_imageUV, 0.);',
@@ -114,11 +114,7 @@ let currentUniforms;
 let currentImageSource = '';
 
 function dispose(shader) {
-  if (!shader) return;
-  const context = shader.canvasElement.getContext('webgl2');
-  shader.dispose();
-  // Paper disposes its objects; release the context too when browsing the catalog.
-  context?.getExtension('WEBGL_lose_context')?.loseContext();
+  shader?.dispose();
 }
 
 async function loadImage(source) {

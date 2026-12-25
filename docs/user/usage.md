@@ -21,7 +21,7 @@ controls; detailed Paper parameter tooltips currently fall back to English.
    or Kitty; Kitty entries carry its logo. Applying a preset again moves it to
    the front instead of adding a duplicate.
 2. Choose a preset thumbnail in the grid below the preview.
-   Every shader from Paper 0.0.81 is available through the collection, with its
+   Every shader from Paper 0.0.84 is available through the collection, with its
    original settings and presets. The grid includes the wallpaper's **Original**,
    Paper presets, and your saved configurations for that shader. When **Paper Default**
    has the same settings as **Original**, only **Original** is shown. The selected
@@ -32,8 +32,10 @@ controls; detailed Paper parameter tooltips currently fall back to English.
 3. Choose a color swatch for the native picker with opacity, or type a hex, RGB,
    or HSL value and press Enter. Change the color count and use the arrows to
    reorder colors. **Shader settings** contains the effect's sliders, exact
-   numeric inputs, shape options, switches, and independent colors. Changes and
-   favorites and recent applies are saved automatically.
+   numeric inputs, shape options, switches, and independent colors. Sliders cover
+   Paper's recommended range, while exact numeric inputs and pasted Paper code
+   also accept uncapped or extended values up to each control's hard limit. Changes
+   and favorites and recent applies are saved automatically.
 4. Expand **Position & size** for scale, rotation, offsets, origin, fit, and world
    dimensions. A world dimension of 0 follows the canvas.
 5. Use the circular play/pause button in the preview's bottom-left corner to hold
@@ -223,6 +225,17 @@ settings into **Import Paper Settings…** on the other device; the image is sav
 locally with its shader settings. Imports support settings up to 45 MB with an
 embedded PNG up to 32 MB. The sample image and removed-image choice also transfer.
 An importable example is included in `examples/paper-ink.json`.
+
+Paper 0.0.84 updates **Spiral** (`strokeTaper` now ranges from `-1` to `1` with
+positive values thinning the stroke, `strokeCap` draws a round cap, and the
+Droplet preset is refreshed), **Fluted Glass** (`marginTop` and `marginBottom`
+are swapped back and crossing margins invert the mask), **Static Mesh Gradient**
+(`mixing` curve remapped), **Simplex Noise** (`softness` curve remapped;
+Wallshader's original Tidal and Contour presets adjust their defaults to preserve
+their look), **Smoke Ring** (`innerShape` capped to `0..2` and `noiseIterations`
+to `1..8`), and premultiplied-alpha image uploads across image filters. Existing
+saved presets for those shaders may look slightly different and should be reviewed
+before applying.
 
 Paper 0.0.81 rebuilds **Paper Texture** with paper, shadow, and background colors,
 image blending, distortion and clipping, and separate folds, wrinkles, and crumples.

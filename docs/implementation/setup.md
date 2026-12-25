@@ -262,16 +262,19 @@ Afterward, changing the rendering selection only needs another wallpaper apply.
 For new upstream releases, follow [Updating shaders from Paper](update-paper-shaders.md)
 to check publication, review the changelog, and apply and verify the update.
 
-The renderer is pinned to Paper 0.0.81. Before upgrading it, check the upstream
+The renderer is pinned to Paper 0.0.84. Before upgrading it, check the upstream
 shader uniform definitions, ShaderMount API, licensing, and all native captures.
 The build preserves the dependency's LICENSE and NOTICE in `data/third-party/`.
-The 0.0.81 update includes Paper Texture's new controls and presets. Its legacy
-settings conversion follows the upstream migration guide, with alpha-aware hex
-mixing and unchanged RGB/HSL background colors for the new paper layer. Native
-checks render every Paper Texture preset both procedurally and with the sample image.
+The 0.0.81 update includes Paper Texture's controls and presets, and its legacy
+settings conversion remains in `paper-migration.js`. The 0.0.82–0.0.84 updates
+add ShaderMount disposal and frame-scheduling optimizations, premultiplied alpha
+image uploads (mirrored in Kitty's texture packer), antialiasing improvements,
+extended/uncapped numeric parameter limits separated from recommended slider
+ranges, and updated presets. Native checks render every Paper Texture preset both
+procedurally and with the sample image.
 
 To regenerate editor metadata, clone the upstream repo, check out
-`43cd68db79fa0b1759f72ffc941b3238e2a3954c`, then run:
+`0b37965274993bdc37217cdb70bbbed6360a3b40`, then run:
 
 ```sh
 bun scripts/sync-paper.js /path/to/paper-shaders-checkout

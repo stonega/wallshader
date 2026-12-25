@@ -22,7 +22,7 @@ let
   paperVersion = manifest.dependencies."@paper-design/shaders";
   paper = fetchurl {
     url = "https://registry.npmjs.org/@paper-design/shaders/-/shaders-${paperVersion}.tgz";
-    hash = "sha256-ZeMRBiOenC2ovlLENx1h7+Yl+pX7nylEl3vpYiwquog=";
+    hash = "sha256-8YWignZZ0pndPeRq1KZNxUw2OFj2J04fQNiUmLvlg1c=";
   };
   extensionUuid = "wallshader@wallshader.github.io";
   runtimeInputs = [
@@ -87,7 +87,7 @@ stdenv.mkDerivation (finalAttrs: {
   preConfigure = ''
     mkdir -p node_modules/@paper-design/shaders
     tar -xzf ${paper} --strip-components=1 -C node_modules/@paper-design/shaders
-    # Paper 0.0.81 uses undefined equal-edge smoothstep for imported metal logos.
+    # Paper 0.0.84 uses undefined equal-edge smoothstep for imported metal logos.
     patch -d node_modules/@paper-design/shaders -p1 < ${./patches/paper-liquid-metal-frame.patch}
     cat >> node_modules/@paper-design/shaders/NOTICE <<'NOTICE'
 

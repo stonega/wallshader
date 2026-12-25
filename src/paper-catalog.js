@@ -1,4 +1,4 @@
-// Generated from Paper Shaders 0.0.81. See scripts/sync-paper.js.
+// Generated from Paper Shaders 0.0.84. See scripts/sync-paper.js.
 // Paper's Apache-2.0 LICENSE and NOTICE are in data/third-party/.
 export const PAPER_SHADERS = {
   'color-panels': {
@@ -53,27 +53,28 @@ export const PAPER_SHADERS = {
         key: 'angle1',
         label: 'Angle1',
         type: 'number',
-        description: 'Skew angle applied to all panes (-1 to 1)',
-        min: -1,
-        max: 1,
+        description:
+          'Skew angle applied to all panes (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
         key: 'angle2',
         label: 'Angle2',
         type: 'number',
-        description: 'Skew angle applied to all panes (-1 to 1)',
-        min: -1,
-        max: 1,
+        description:
+          'Skew angle applied to all panes (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
         key: 'length',
         label: 'Length',
         type: 'number',
-        description: 'Panel length relative to total height (0 to 3)',
+        description:
+          'Panel length, relative to total height (min 0, recommended 0 to 3)',
         min: 0,
-        max: 3,
+        recommendedRange: [0, 3],
         step: 0.01,
       },
       {
@@ -86,36 +87,38 @@ export const PAPER_SHADERS = {
         key: 'blur',
         label: 'Blur',
         type: 'number',
-        description: 'Side blur, 0 for sharp edges (0 to 0.5)',
+        description:
+          'Side blur, 0 for sharp edges (min 0, recommended 0 to 0.5)',
         min: 0,
-        max: 0.5,
+        recommendedRange: [0, 0.5],
         step: 0.01,
       },
       {
         key: 'fadeIn',
         label: 'Fade In',
         type: 'number',
-        description: 'Transparency near central axis (0 to 1)',
+        description:
+          'Transparency near central axis (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'fadeOut',
         label: 'Fade Out',
         type: 'number',
-        description: 'Transparency near viewer (0 to 1)',
+        description: 'Transparency near viewer (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'density',
         label: 'Density',
         type: 'number',
-        description: 'Angle between every 2 panels (0.25 to 7)',
-        min: 0.25,
-        max: 7,
+        description: 'Angle between every 2 panels (min 0, recommended 0 to 7)',
+        min: 0,
+        recommendedRange: [0, 7],
         step: 0.01,
       },
       {
@@ -123,7 +126,7 @@ export const PAPER_SHADERS = {
         label: 'Gradient',
         type: 'number',
         description:
-          'Color mixing within a panel, 0 = solid, 1 = gradient, needs 2+ colors (0 to 1)',
+          'Color mixing within a panel (0 = solid panel color, 1 = gradient of two colors), needs 2+ colors (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -407,9 +410,9 @@ export const PAPER_SHADERS = {
         key: 'size',
         label: 'Size',
         type: 'number',
-        description: 'Pixel size of dithering grid (0.5 to 20)',
-        min: 0.5,
-        max: 20,
+        description: 'Pixel size of dithering grid',
+        min: 0,
+        recommendedRange: [0.1, 120],
         step: 0.01,
       },
     ],
@@ -673,27 +676,30 @@ export const PAPER_SHADERS = {
         key: 'size',
         label: 'Size',
         type: 'number',
-        description: 'Base size of each shape in pixels (1 to 100)',
-        min: 1,
-        max: 100,
+        description:
+          'Base size of each shape, pixels (min 0, recommended 0 to 100)',
+        min: 0,
+        recommendedRange: [0, 100],
         step: 0.01,
       },
       {
         key: 'gapX',
         label: 'Gap X',
         type: 'number',
-        description: 'Pattern horizontal spacing in pixels (2 to 500)',
-        min: 2,
-        max: 500,
+        description:
+          'Pattern horizontal spacing, pixels (min 0, recommended 0 to 1000)',
+        min: 0,
+        recommendedRange: [0, 1000],
         step: 0.01,
       },
       {
         key: 'gapY',
         label: 'Gap Y',
         type: 'number',
-        description: 'Pattern vertical spacing in pixels (2 to 500)',
-        min: 2,
-        max: 500,
+        description:
+          'Pattern vertical spacing, pixels (min 0, recommended 0 to 1000)',
+        min: 0,
+        recommendedRange: [0, 1000],
         step: 0.01,
       },
       {
@@ -701,9 +707,9 @@ export const PAPER_SHADERS = {
         label: 'Stroke Width',
         type: 'number',
         description:
-          'Outline stroke width in pixels, needs colorStroke alpha > 0 (0 to 50)',
+          'Outline stroke width, pixels, needs colorStroke alpha > 0 (min 0, recommended 0 to 100)',
         min: 0,
-        max: 50,
+        recommendedRange: [0, 100],
         step: 0.01,
       },
       {
@@ -711,9 +717,8 @@ export const PAPER_SHADERS = {
         label: 'Size Range',
         type: 'number',
         description:
-          'Random variation in shape size, 0 = uniform, higher = random up to base size (0 to 1)',
-        min: 0,
-        max: 1,
+          'Random variation in shape size, 0 = uniform size, higher = random value up to base size (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -721,9 +726,9 @@ export const PAPER_SHADERS = {
         label: 'Opacity Range',
         type: 'number',
         description:
-          'Random variation in shape opacity, 0 = opaque, higher = semi-transparent (0 to 1)',
+          'Random variation in shape opacity, 0 = all shapes opaque, higher = semi-transparent dots (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -972,9 +977,9 @@ export const PAPER_SHADERS = {
         label: 'Size Range',
         type: 'number',
         description:
-          'Random variation in shape size, 0 = uniform, higher = random up to base size (0 to 1)',
+          'Random variation in shape size, 0 = uniform size, higher = random value up to base size (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -982,9 +987,10 @@ export const PAPER_SHADERS = {
         label: 'Spreading',
         type: 'number',
         description:
-          'Maximum orbit distance around cell center, dots are static at 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Maximum orbit distance, dots are static at spreading = 0 (-2 to 2, recommended 0 to 1)',
+        min: -2,
+        max: 2,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -992,7 +998,7 @@ export const PAPER_SHADERS = {
         label: 'Steps Per Color',
         type: 'number',
         description:
-          'Number of extra colors between base colors, 1 = N colors, 2 = 2×N, etc., needs 2+ colors (1 to 4)',
+          'Number of extra colors between base colors (1 = N colors, 2 = 2×N, 3 = 3×N, …), needs 2+ colors (1 to 4, integer)',
         min: 1,
         max: 4,
         step: 1,
@@ -1230,37 +1236,37 @@ export const PAPER_SHADERS = {
         label: 'Shadows',
         type: 'number',
         description:
-          'Color gradient added over image and background, following distortion shape, needs colorShadow alpha > 0 (0 to 1)',
+          'Color gradient added over both image and background, following the distortion shape, needs colorShadow alpha > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'size',
         label: 'Size',
         type: 'number',
-        description: 'Size of the distortion shape grid (0 to 1)',
+        description:
+          'Size of the distortion shape grid (min 0, recommended 0.01 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0.01, 1],
         step: 0.01,
       },
       {
         key: 'angle',
         label: 'Angle',
         type: 'number',
-        description:
-          'Direction of the grid relative to the image in degrees (0 to 180)',
-        min: 0,
-        max: 180,
+        description: 'Direction of the grid relative to the image in degrees',
+        recommendedRange: [-360, 360],
         step: 0.01,
       },
       {
         key: 'distortion',
         label: 'Distortion',
         type: 'number',
-        description: 'Power of distortion applied within each stripe (0 to 1)',
+        description:
+          'Power of distortion applied within each stripe (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -1268,9 +1274,8 @@ export const PAPER_SHADERS = {
         label: 'Shift',
         type: 'number',
         description:
-          'Texture shift in direction opposite to the grid, needs distortion > 0 (-1 to 1)',
-        min: -1,
-        max: 1,
+          'Texture shift in direction opposite to the grid, needs distortion > 0 (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
@@ -1278,7 +1283,7 @@ export const PAPER_SHADERS = {
         label: 'Blur',
         type: 'number',
         description:
-          'One-directional blur over the image and extra blur around edges (0 to 1)',
+          'One-directional blur over the image and extra blur around the edges (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -1288,18 +1293,18 @@ export const PAPER_SHADERS = {
         label: 'Edges',
         type: 'number',
         description:
-          'Glass distortion and softness on the image edges (0 to 1)',
+          'Glass distortion and softness on the image edges (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'stretch',
         label: 'Stretch',
         type: 'number',
-        description: 'Extra distortion along the grid lines (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Extra distortion along the grid lines (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -1315,7 +1320,7 @@ export const PAPER_SHADERS = {
         label: 'Highlights',
         type: 'number',
         description:
-          'Thin strokes along distortion shape, useful for antialiasing on small grid (0 to 1)',
+          'Thin strokes along distortion shape; useful for antialiasing on the small grid (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -1369,18 +1374,19 @@ export const PAPER_SHADERS = {
         label: 'Grain Mixer',
         type: 'number',
         description:
-          'Strength of grain distortion applied to shape edges, needs distortion > 0 (0 to 1)',
+          'Strength of grain distortion applied to the shapes’ edges, needs distortion > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'grainOverlay',
         label: 'Grain Overlay',
         type: 'number',
-        description: 'Post-processing black/white grain overlay (0 to 1)',
+        description:
+          'Post-processing b/w grain overlay (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
@@ -1717,9 +1723,8 @@ export const PAPER_SHADERS = {
         label: 'Inner Distortion',
         type: 'number',
         description:
-          'Power of smoke distortion inside the input shape, needs innerGlow > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Power of smoke distortion inside the input shape, defined by the alpha channel, needs innerGlow > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -1727,9 +1732,8 @@ export const PAPER_SHADERS = {
         label: 'Outer Distortion',
         type: 'number',
         description:
-          'Power of smoke distortion outside the input shape, needs outerGlow > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Power of smoke distortion outside the input shape, defined by the alpha channel, needs outerGlow > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -1737,9 +1741,9 @@ export const PAPER_SHADERS = {
         label: 'Outer Glow',
         type: 'number',
         description:
-          'Visibility of smoke shape outside the input shape (0 to 1)',
+          'Visibility of smoke shape out of the input shape, shape defined by alpha channel (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -1747,9 +1751,9 @@ export const PAPER_SHADERS = {
         label: 'Inner Glow',
         type: 'number',
         description:
-          'Visibility of smoke shape inside the input shape (0 to 1)',
+          'Visibility of smoke shape inside the input shape, shape defined by alpha channel (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -1764,27 +1768,25 @@ export const PAPER_SHADERS = {
         label: 'Offset',
         type: 'number',
         description:
-          'Vertical offset of smoke inside the shape, needs innerGlow > 0 (-1 to 1)',
-        min: -1,
-        max: 1,
+          'Vertical offset of smoke inside the shape, needs innerGlow > 0 (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
         key: 'angle',
         label: 'Angle',
         type: 'number',
-        description: 'Smoke direction in degrees (0 to 360)',
-        min: 0,
-        max: 360,
+        description: 'Smoke direction in degrees',
+        recommendedRange: [-360, 360],
         step: 0.01,
       },
       {
         key: 'size',
         label: 'Size',
         type: 'number',
-        description: 'Size of smoke shape relative to the image box (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Size of smoke shape relative to the image box (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -2062,19 +2064,18 @@ export const PAPER_SHADERS = {
         key: 'density',
         label: 'Density',
         type: 'number',
-        description: 'The number of rays (0 to 1)',
+        description: 'Number of rays (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'spotty',
         label: 'Spotty',
         type: 'number',
-        description:
-          'The length of the rays, higher = more spots/shorter rays (0 to 1)',
+        description: 'Length of the rays (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -2082,9 +2083,9 @@ export const PAPER_SHADERS = {
         label: 'Mid Intensity',
         type: 'number',
         description:
-          'Brightness/intensity of the central glow, needs midSize > 0 (0 to 1)',
+          'Brightness/intensity of the central glow, needs midSize > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -2092,18 +2093,19 @@ export const PAPER_SHADERS = {
         label: 'Mid Size',
         type: 'number',
         description:
-          'Size of the circular glow shape in the center, needs midIntensity > 0 (0 to 1)',
+          'Size of the circular glow shape in the center, needs midIntensity > 0 (min 0, recommended 0 to 10)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 10],
         step: 0.01,
       },
       {
         key: 'intensity',
         label: 'Intensity',
         type: 'number',
-        description: 'Visibility/strength of the rays (0 to 1)',
+        description:
+          'Visibility/strength of the rays (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -2111,9 +2113,8 @@ export const PAPER_SHADERS = {
         label: 'Bloom',
         type: 'number',
         description:
-          'Strength of the bloom/overlay effect, 0 = alpha blend, 1 = additive blend (0 to 1)',
-        min: 0,
-        max: 1,
+          'Strength of the bloom/overlay effect (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
@@ -2347,18 +2348,17 @@ export const PAPER_SHADERS = {
         label: 'Softness',
         type: 'number',
         description:
-          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (0 to 1)',
-        min: 0,
-        max: 1,
+          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'intensity',
         label: 'Intensity',
         type: 'number',
-        description: 'Distortion between color bands (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Distortion between color bands (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -2684,25 +2684,25 @@ export const PAPER_SHADERS = {
         key: 'size',
         label: 'Size',
         type: 'number',
-        description: 'Halftone cell size (0 to 1)',
+        description:
+          'Grid size, relative to image box (min 0, recommended 0.01 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0.01, 1],
         step: 0.01,
       },
       {
         key: 'contrast',
         label: 'Contrast',
         type: 'number',
-        description: 'Image contrast adjustment (0 to 2)',
-        min: 0,
-        max: 2,
+        description: 'Input image contrast (no limits, recommended 0 to 2)',
+        recommendedRange: [0, 2],
         step: 0.01,
       },
       {
         key: 'softness',
         label: 'Softness',
         type: 'number',
-        description: 'Edge softness of dots (0 to 1)',
+        description: 'Dots edge softness (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -2712,27 +2712,29 @@ export const PAPER_SHADERS = {
         label: 'Grain Size',
         type: 'number',
         description:
-          'Size of grain texture, applied to both grain and overlay, needs grainMixer or grainOverlay > 0 (0 to 1)',
+          'Grain texture size for both grain and overlay, relative to image box, needs grainMixer or grainOverlay > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'grainMixer',
         label: 'Grain Mixer',
         type: 'number',
-        description: 'Strength of grain affecting dot size (0 to 1)',
+        description:
+          'Strength of grain disturbing dots shape (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'grainOverlay',
         label: 'Grain Overlay',
         type: 'number',
-        description: 'Strength of grain overlay on final output (0 to 1)',
+        description:
+          'Post-processing b/w grain overlay (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -2740,7 +2742,7 @@ export const PAPER_SHADERS = {
         label: 'Grid Noise',
         type: 'number',
         description:
-          'Strength of smooth noise applied to both dot positions and color sampling, positions only with sharp type (0 to 1)',
+          'Displaces both dot positions and color sampling points (positions only with sharp type); naturally makes the background more visible (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -2750,9 +2752,8 @@ export const PAPER_SHADERS = {
         label: 'Flood C',
         type: 'number',
         description:
-          'Flat cyan dot size adjustment applied uniformly, needs colorC alpha > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Uniform cyan flood applied to all dots, needs colorC alpha > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -2760,9 +2761,8 @@ export const PAPER_SHADERS = {
         label: 'Flood M',
         type: 'number',
         description:
-          'Flat magenta dot size adjustment applied uniformly, needs colorM alpha > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Uniform magenta flood applied to all dots, needs colorM alpha > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -2770,9 +2770,8 @@ export const PAPER_SHADERS = {
         label: 'Flood Y',
         type: 'number',
         description:
-          'Flat yellow dot size adjustment applied uniformly, needs colorY alpha > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Uniform yellow flood applied to all dots, needs colorY alpha > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -2780,9 +2779,8 @@ export const PAPER_SHADERS = {
         label: 'Flood K',
         type: 'number',
         description:
-          'Flat black dot size adjustment applied uniformly, needs colorK alpha > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Uniform black flood applied to all dots, needs colorK alpha > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -2790,7 +2788,7 @@ export const PAPER_SHADERS = {
         label: 'Gain C',
         type: 'number',
         description:
-          'Proportional cyan dot size gain, needs colorC alpha > 0 (enhances existing dots, -1 to 1)',
+          'Proportional cyan gain that enhances existing dots, needs colorC alpha > 0 (-1 to 1)',
         min: -1,
         max: 1,
         step: 0.01,
@@ -2800,7 +2798,7 @@ export const PAPER_SHADERS = {
         label: 'Gain M',
         type: 'number',
         description:
-          'Proportional magenta dot size gain, needs colorM alpha > 0 (enhances existing dots, -1 to 1)',
+          'Proportional magenta gain that enhances existing dots, needs colorM alpha > 0 (-1 to 1)',
         min: -1,
         max: 1,
         step: 0.01,
@@ -2810,7 +2808,7 @@ export const PAPER_SHADERS = {
         label: 'Gain Y',
         type: 'number',
         description:
-          'Proportional yellow dot size gain, needs colorY alpha > 0 (enhances existing dots, -1 to 1)',
+          'Proportional yellow gain that enhances existing dots, needs colorY alpha > 0 (-1 to 1)',
         min: -1,
         max: 1,
         step: 0.01,
@@ -2820,7 +2818,7 @@ export const PAPER_SHADERS = {
         label: 'Gain K',
         type: 'number',
         description:
-          'Proportional black dot size gain, needs colorK alpha > 0 (enhances existing dots, -1 to 1)',
+          'Proportional black gain that enhances existing dots, needs colorK alpha > 0 (-1 to 1)',
         min: -1,
         max: 1,
         step: 0.01,
@@ -3175,18 +3173,20 @@ export const PAPER_SHADERS = {
         key: 'size',
         label: 'Size',
         type: 'number',
-        description: 'Grid size relative to the image box (0 to 1)',
+        description:
+          'Grid size relative to the image box (min 0, recommended 0.01 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0.01, 1],
         step: 0.01,
       },
       {
         key: 'radius',
         label: 'Radius',
         type: 'number',
-        description: 'Maximum dot size relative to grid cell (0 to 2)',
+        description:
+          'Maximum dot size, relative to the grid cell (min 0, recommended 0 to 2)',
         min: 0,
-        max: 2,
+        recommendedRange: [0, 2],
         step: 0.01,
       },
       {
@@ -3194,9 +3194,9 @@ export const PAPER_SHADERS = {
         label: 'Contrast',
         type: 'number',
         description:
-          'Contrast applied to the sampled image, at 0 the luminance is flat so all the dots get equal size (0 to 1)',
+          'Contrast of the sampled image: at 0 luminance is flat, so all dots are equal size and the image is lost, with originalColors, dots still take the image colors (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -3218,18 +3218,19 @@ export const PAPER_SHADERS = {
         label: 'Grain Mixer',
         type: 'number',
         description:
-          'Strength of grain distortion applied to shape edges (0 to 1)',
+          'Strength of grain distortion applied to shape edges (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'grainOverlay',
         label: 'Grain Overlay',
         type: 'number',
-        description: 'Post-processing black/white grain overlay (0 to 1)',
+        description:
+          'Post-processing b/w grain overlay (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -3237,9 +3238,9 @@ export const PAPER_SHADERS = {
         label: 'Grain Size',
         type: 'number',
         description:
-          'Scale applied to both grain distortion and grain overlay, needs grainMixer or grainOverlay > 0 (0 to 1)',
+          'Scale of both grain distortion and grain overlay, needs grainMixer or grainOverlay > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -3520,9 +3521,8 @@ export const PAPER_SHADERS = {
         label: 'Contour',
         type: 'number',
         description:
-          'Heat intensity near the edges of the input shape (0 to 1)',
-        min: 0,
-        max: 1,
+          'Heat intensity near the edges of the input shape (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -3530,36 +3530,38 @@ export const PAPER_SHADERS = {
         label: 'Angle',
         type: 'number',
         description:
-          'Direction of the heatwaves in degrees, needs innerGlow or outerGlow > 0 (0 to 360)',
-        min: 0,
-        max: 360,
+          'Direction of the heatwaves in degrees (angle relative to the shape), needs innerGlow or outerGlow > 0',
+        recommendedRange: [-360, 360],
         step: 0.01,
       },
       {
         key: 'noise',
         label: 'Noise',
         type: 'number',
-        description: 'Grain applied across the entire graphic (0 to 1)',
+        description:
+          'Grain applied across the entire graphic (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'innerGlow',
         label: 'Inner Glow',
         type: 'number',
-        description: 'Size of the heated area inside the input shape (0 to 1)',
+        description:
+          'Size of the heated area inside the input shape (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'outerGlow',
         label: 'Outer Glow',
         type: 'number',
-        description: 'Size of the heated area outside the input shape (0 to 1)',
+        description:
+          'Size of the heated area outside the input shape (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -3767,9 +3769,10 @@ export const PAPER_SHADERS = {
         key: 'size',
         label: 'Size',
         type: 'number',
-        description: 'Pixel size of dithering grid (0.5 to 20)',
-        min: 0.5,
-        max: 20,
+        description:
+          'Pixel size of dithering grid; linked to the screen space, not to the image box (min 0, recommended 0.1 to 120)',
+        min: 0,
+        recommendedRange: [0.1, 120],
         step: 0.01,
       },
       {
@@ -3777,7 +3780,7 @@ export const PAPER_SHADERS = {
         label: 'Color Steps',
         type: 'number',
         description:
-          'Number of colors to use, applies to both color modes (1 to 7)',
+          'Number of colors to use, applies to both color modes (1 to 7, integer)',
         min: 1,
         max: 7,
         step: 1,
@@ -4029,9 +4032,8 @@ export const PAPER_SHADERS = {
         label: 'Spread',
         type: 'number',
         description:
-          'Strength of the color split; how far the color layers are pushed apart; 0 is off (0 to 1)',
-        min: 0,
-        max: 1,
+          'Color split strength, how far the layers are pushed apart; the master control for chromatic aberration: at 0 there is no split and other color controls do nothing (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -4039,9 +4041,8 @@ export const PAPER_SHADERS = {
         label: 'Bias',
         type: 'number',
         description:
-          'Shifts the colors toward one end of the spread; 0 spaces them evenly, needs spread > 0, count > 2 (-1 to 1)',
-        min: -1,
-        max: 1,
+          'Color distribution along the spread: 0 = even, toward ±1 = bunched at one end of the fan and spread out at the other, needs spread > 0, count > 2 (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
@@ -4049,9 +4050,8 @@ export const PAPER_SHADERS = {
         label: 'Angle',
         type: 'number',
         description:
-          'Direction of the spread in degrees, needs spread > 0, perspective < 1 (0 to 360)',
-        min: 0,
-        max: 360,
+          'Angle of the color spread in degrees, needs spread > 0, perspective < 1',
+        recommendedRange: [-360, 360],
         step: 0.01,
       },
       {
@@ -4059,9 +4059,8 @@ export const PAPER_SHADERS = {
         label: 'Perspective',
         type: 'number',
         description:
-          'Shapes the spread direction from a straight line (0) to a radial burst out from the centre (1), needs spread > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Spread direction: 0 = straight line along angle, 1 = radial burst from the center, needs spread > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -4069,7 +4068,7 @@ export const PAPER_SHADERS = {
         label: 'Count',
         type: 'number',
         description:
-          'Number of sampled color layers along the spread; higher is smoother and costlier, needs spread > 0 (2 to 50)',
+          'Number of color layers in the spread: more blend into a blur, fewer stay as separate ghost copies, needs spread > 0 (2 to 50, integer)',
         min: 2,
         max: 50,
         step: 1,
@@ -4079,9 +4078,9 @@ export const PAPER_SHADERS = {
         label: 'Dispersion',
         type: 'number',
         description:
-          'Overall amount of color dispersion; 1 gives each layer its own color from the spectrum, 0 keeps the original image color, needs spread > 0 (0 to 1)',
+          'Color dispersion: 1 = each layer gets its own spectrum color for a chromatic aberration look, 0 = all layers keep the image color for a plain blur, needs spread > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -4089,9 +4088,8 @@ export const PAPER_SHADERS = {
         label: 'Dispersion Shift',
         type: 'number',
         description:
-          'Balance of the dispersion between a soft circular zone at the centre and the rest of the image; 0 applies it evenly, -1 keeps it in the centre only, 1 keeps it at the edges only, needs spread > 0, dispersion > 0 (-1 to 1)',
-        min: -1,
-        max: 1,
+          'Where dispersion applies: 0 = whole image, -1 = soft circular center zone only, 1 = edges only, needs spread > 0, dispersion > 0 (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
@@ -4099,7 +4097,7 @@ export const PAPER_SHADERS = {
         label: 'Dispersion Color',
         type: 'number',
         description:
-          'Rotates the colors around the hue wheel, 0 to 1 for a full turn, needs spread > 0, dispersion > 0',
+          'Rotates the colors around the hue wheel, 0 to 1 for a full turn, needs spread > 0, dispersion > 0 (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -4109,7 +4107,7 @@ export const PAPER_SHADERS = {
         label: 'Focus Center',
         type: 'number',
         description:
-          'Reduces the spread in a circular zone at the centre; 0 keeps it full to the centre, needs spread > 0 (0 to 1)',
+          'Reduces the spread in a circular center zone: 0 = full spread, higher = layers move closer, creating a focus illusion, needs spread > 0 (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -4119,7 +4117,7 @@ export const PAPER_SHADERS = {
         label: 'Focus Edges',
         type: 'number',
         description:
-          'Reduces the spread toward the edges; 0 keeps it full to the edges, 1 restores the original image there, needs spread > 0 (0 to 1)',
+          'Reduces the spread along the image edges: 0 = full spread, 1 = original image at the edges whatever the spread, needs spread > 0 (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -4129,9 +4127,8 @@ export const PAPER_SHADERS = {
         label: 'Swirl',
         type: 'number',
         description:
-          'Rotates the color layers around the centre by an angle growing along the spread; 0 is off, needs spread > 0 (-1 to 1)',
-        min: -1,
-        max: 1,
+          'Bends the spread around the image center so layers trail along circles like a vortex; each layer rotates by an angle growing along the spread, fading out beyond the inscribed circle, needs spread > 0 (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
@@ -4139,9 +4136,9 @@ export const PAPER_SHADERS = {
         label: 'Noise',
         type: 'number',
         description:
-          'Scatters the spread direction with noise; 0 is off, needs spread > 0 (0 to 1)',
+          'Noise distortion over the spread direction within the spread distance, needs spread > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -4149,9 +4146,9 @@ export const PAPER_SHADERS = {
         label: 'Noise Frequency',
         type: 'number',
         description:
-          'Frequency of the noise, 0 to 1 mapped internally to 0 to 18; higher is finer, needs spread > 0, noise > 0',
+          'Noise frequency (scale), higher value gives more detailed distortion, needs spread > 0, noise > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -4159,9 +4156,8 @@ export const PAPER_SHADERS = {
         label: 'Noise Offset',
         type: 'number',
         description:
-          'Offsets the noise pattern for a different seed, 0 to 1 mapped internally to 0 to 30, needs spread > 0, noise > 0',
-        min: 0,
-        max: 1,
+          'Moves the noise diagonally; works as a seed for a different scatter, needs spread > 0, noise > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -4169,9 +4165,8 @@ export const PAPER_SHADERS = {
         label: 'Lens Bulge',
         type: 'number',
         description:
-          'Radial lens warp of the image geometry; positive bulges out like a fisheye/barrel, negative pinches in like a pincushion; strong positive values fade out the corners (-1 to 1)',
-        min: -1,
-        max: 1,
+          'Lens warp of the image geometry, applied before the color spread: 0 = flat, positive = fisheye bulge, negative = pincushion; strong positive values fade the corners (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
@@ -4179,9 +4174,8 @@ export const PAPER_SHADERS = {
         label: 'Lens Circle',
         type: 'number',
         description:
-          'Squeezes pixels outside the inscribed circle inward so the outline becomes a circle; also turns the spread radial and damps it near the rim; 0 is off, 1 is full (0 to 1)',
-        min: 0,
-        max: 1,
+          'Squeezes pixels outside the circle inward: 0 = off, 1 = exact circular image at any lensBulge; near the rim it also makes the spread radial and damps it, keeping the edge clean (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -4189,18 +4183,19 @@ export const PAPER_SHADERS = {
         label: 'Grain Mixer',
         type: 'number',
         description:
-          'Scatters the spread with grain noise, breaking up the edges of the color layers, needs spread > 0 (0 to 1)',
+          'Scatters the spread with grain noise, breaking up the edges of the colored layers, needs spread > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'grainOverlay',
         label: 'Grain Overlay',
         type: 'number',
-        description: 'Post-processing black/white grain overlay (0 to 1)',
+        description:
+          'Post-processing b/w grain overlay (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -4208,9 +4203,8 @@ export const PAPER_SHADERS = {
         label: 'Image X',
         type: 'number',
         description:
-          'Pans the image horizontally behind the effect; 0 is centred (-1 to 1)',
-        min: -1,
-        max: 1,
+          'Pans the image horizontally behind the effect without moving the effect, 0 = centered (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
@@ -4218,9 +4212,8 @@ export const PAPER_SHADERS = {
         label: 'Image Y',
         type: 'number',
         description:
-          'Pans the image vertically behind the effect; 0 is centred (-1 to 1)',
-        min: -1,
-        max: 1,
+          'Pans the image vertically behind the effect without moving the effect, 0 = centered (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
     ],
@@ -4556,9 +4549,9 @@ export const PAPER_SHADERS = {
         key: 'distortion',
         label: 'Distortion',
         type: 'number',
-        description: 'Noise distortion over the stripes pattern (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Noise distortion over the stripes pattern (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -4566,45 +4559,43 @@ export const PAPER_SHADERS = {
         label: 'Softness',
         type: 'number',
         description:
-          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (0 to 1)',
+          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'repetition',
         label: 'Repetition',
         type: 'number',
-        description: 'Density of pattern stripes (1 to 10)',
-        min: 1,
-        max: 10,
+        description:
+          'Density of pattern stripes (no limits, recommended 1 to 10)',
+        recommendedRange: [1, 10],
         step: 0.01,
       },
       {
         key: 'shiftRed',
         label: 'Shift Red',
         type: 'number',
-        description: 'R-channel dispersion (-1 to 1)',
-        min: -1,
-        max: 1,
+        description: 'R-channel dispersion (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
         key: 'shiftBlue',
         label: 'Shift Blue',
         type: 'number',
-        description: 'B-channel dispersion (-1 to 1)',
-        min: -1,
-        max: 1,
+        description: 'B-channel dispersion (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
         key: 'angle',
         label: 'Angle',
         type: 'number',
-        description: 'Direction of pattern animation in degrees (0 to 360)',
-        min: 0,
-        max: 360,
+        description:
+          'Direction of pattern animation in degrees, angle relative to the shape',
+        recommendedRange: [-360, 360],
         step: 0.01,
       },
       {
@@ -4853,18 +4844,18 @@ export const PAPER_SHADERS = {
         key: 'distortion',
         label: 'Distortion',
         type: 'number',
-        description: 'Power of organic noise distortion (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Power of organic noise distortion (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'swirl',
         label: 'Swirl',
         type: 'number',
-        description: 'Power of vortex distortion (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Power of vortex distortion (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -4872,18 +4863,19 @@ export const PAPER_SHADERS = {
         label: 'Grain Mixer',
         type: 'number',
         description:
-          'Strength of grain distortion applied to shape edges (0 to 1)',
+          'Strength of grain distortion applied to the shapes’ edges (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'grainOverlay',
         label: 'Grain Overlay',
         type: 'number',
-        description: 'Post-processing black/white grain overlay (0 to 1)',
+        description:
+          'Post-processing b/w grain overlay (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
@@ -5078,9 +5070,9 @@ export const PAPER_SHADERS = {
         key: 'size',
         label: 'Size',
         type: 'number',
-        description: 'Size of the balls (0 to 1)',
+        description: 'Size of the balls (min 0, recommended 0.01 to 1.25)',
         min: 0,
-        max: 1,
+        recommendedRange: [0.01, 1.25],
         step: 0.01,
       },
       {
@@ -5294,9 +5286,10 @@ export const PAPER_SHADERS = {
         key: 'brightness',
         label: 'Brightness',
         type: 'number',
-        description: 'Luminosity of the crossing points (0 to 1)',
+        description:
+          'Luminosity of the crossing points (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -5304,9 +5297,8 @@ export const PAPER_SHADERS = {
         label: 'Contrast',
         type: 'number',
         description:
-          'Sharpness of the transition between colorMid and colorBack (0 to 1)',
-        min: 0,
-        max: 1,
+          'Sharpness of the transition between colorMid and colorBack (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
@@ -5528,9 +5520,10 @@ export const PAPER_SHADERS = {
         key: 'blending',
         label: 'Blending',
         type: 'number',
-        description: 'Amount of image-to-paper blending, needs image (0 to 1)',
+        description:
+          'Amount of image-to-paper blending (0 = original image color, 1 = image multiplied with the paper pattern), needs image (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -5538,9 +5531,8 @@ export const PAPER_SHADERS = {
         label: 'Distortion',
         type: 'number',
         description:
-          'How much the image bends with the paper surface, needs image (-1 to 1)',
-        min: -1,
-        max: 1,
+          'How much the image bends with the paper surface; negative values bend it the opposite way, needs image (no limits, recommended -1 to 1)',
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
@@ -5554,27 +5546,27 @@ export const PAPER_SHADERS = {
         label: 'Angle',
         type: 'number',
         description:
-          'Direction the surface is lit from in degrees, also the roughness rows direction, needs crumples, wrinkles, folds, roughnessRows or drops > 0 (0 to 360)',
-        min: 0,
-        max: 360,
+          'Light direction in degrees, clockwise from the canvas top; also sets the direction of the roughness rows, needs crumples, wrinkles, folds, roughnessRows or drops > 0',
+        recommendedRange: [-360, 360],
         step: 0.01,
       },
       {
         key: 'seed',
         label: 'Seed',
         type: 'number',
-        description: 'Seed applied to every pattern (0 to 1000)',
-        min: 0,
-        max: 1000,
+        description:
+          'Seed applied to every pattern: crumples, wrinkles, folds, roughness, fiber and drops (no limits, recommended 0 to 1000)',
+        recommendedRange: [0, 1000],
         step: 0.01,
       },
       {
         key: 'roughness',
         label: 'Roughness',
         type: 'number',
-        description: 'Fine grain covering the surface evenly (0 to 1)',
+        description:
+          'Fine grain covering the surface evenly (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -5582,9 +5574,8 @@ export const PAPER_SHADERS = {
         label: 'Roughness Size',
         type: 'number',
         description:
-          'Scale of the roughness grain, needs roughness > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Scale of the roughness grain, needs roughness > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -5592,9 +5583,9 @@ export const PAPER_SHADERS = {
         label: 'Roughness Rows',
         type: 'number',
         description:
-          'Lines the roughness up into stripes, 0 = even scatter, 1 = laid-paper rows, needs roughness > 0 (0 to 1)',
+          'Aligns roughness into stripes: 0 = even scatter, 1 = laid-paper rows running across the angle direction, needs roughness > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -5602,18 +5593,18 @@ export const PAPER_SHADERS = {
         label: 'Fiber',
         type: 'number',
         description:
-          'Curly thread-like noise covering the surface evenly (0 to 1)',
+          'Curly thread-like noise covering the surface evenly (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'fiberSize',
         label: 'Fiber Size',
         type: 'number',
-        description: 'Scale of the fiber noise, needs fiber > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Scale of the fiber noise, needs fiber > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -5621,7 +5612,7 @@ export const PAPER_SHADERS = {
         label: 'Folds',
         type: 'number',
         description:
-          'Straight vertical and horizontal fold lines producing ridges and valleys (0 to 1)',
+          'Straight vertical and horizontal fold lines producing ridges and valleys, depending on the angle value (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -5630,18 +5621,18 @@ export const PAPER_SHADERS = {
         key: 'foldSizeX',
         label: 'Fold Size X',
         type: 'number',
-        description: 'Size of the vertical folds, needs folds > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Size of the vertical folds; higher values give fewer and wider folds, needs folds > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'foldSizeY',
         label: 'Fold Size Y',
         type: 'number',
-        description: 'Size of the horizontal folds, needs folds > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Size of the horizontal folds; higher values give fewer and wider folds, needs folds > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -5649,9 +5640,8 @@ export const PAPER_SHADERS = {
         label: 'Fold Offset X',
         type: 'number',
         description:
-          'Shifts the vertical folds across the surface, needs folds > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Shifts the vertical folds across the surface, needs folds > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -5659,9 +5649,8 @@ export const PAPER_SHADERS = {
         label: 'Fold Offset Y',
         type: 'number',
         description:
-          'Shifts the horizontal folds across the surface, needs folds > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Shifts the horizontal folds across the surface, needs folds > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -5669,27 +5658,28 @@ export const PAPER_SHADERS = {
         label: 'Wrinkles',
         type: 'number',
         description:
-          'Crumple-like facets repeating across the surface (0 to 1)',
+          'Even facet pattern over the surface; looks like crumple lines but repeats instead of being counted; shaped by seed and angle (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'wrinkleSize',
         label: 'Wrinkle Size',
         type: 'number',
-        description: 'Scale of the wrinkle facets, needs wrinkles > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Scale of the wrinkle facets, needs wrinkles > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'crumples',
         label: 'Crumples',
         type: 'number',
-        description: 'A set of irregular folding lines (0 to 1)',
+        description:
+          'Set of irregular folding lines, shaped by a combination of seed and angle values (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -5697,7 +5687,7 @@ export const PAPER_SHADERS = {
         label: 'Crumple Count',
         type: 'number',
         description:
-          'Number of facets in the crumple field, needs crumples > 0 (2 to 15)',
+          'Number of facets in the crumple field, needs crumples > 0 (2 to 15, integer)',
         min: 2,
         max: 15,
         step: 1,
@@ -5707,9 +5697,9 @@ export const PAPER_SHADERS = {
         label: 'Drops',
         type: 'number',
         description:
-          'Visibility of the speckle pattern, darkens the image instead of coloring it (0 to 1)',
+          'Speckle visibility; unlike other patterns it darkens the image instead of adding a colorShadow shape (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
@@ -6076,9 +6066,9 @@ export const PAPER_SHADERS = {
         label: 'Softness',
         type: 'number',
         description:
-          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (0 to 1)',
+          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -6086,7 +6076,7 @@ export const PAPER_SHADERS = {
         label: 'Octave Count',
         type: 'number',
         description:
-          'Perlin noise octaves number, more octaves for more detailed patterns (1 to 8)',
+          'Perlin noise octaves number, more octaves for more detailed patterns (1 to 8, integer)',
         min: 1,
         max: 8,
         step: 1,
@@ -6096,9 +6086,8 @@ export const PAPER_SHADERS = {
         label: 'Persistence',
         type: 'number',
         description:
-          'Roughness, falloff between octaves, needs octaveCount > 1 (0.3 to 1)',
-        min: 0.3,
-        max: 1,
+          'Roughness, falloff between octaves, needs octaveCount > 1 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -6106,7 +6095,7 @@ export const PAPER_SHADERS = {
         label: 'Lacunarity',
         type: 'number',
         description:
-          'Frequency step, defines how compressed the pattern is, needs octaveCount > 1 (1.5 to 10)',
+          'Frequency step, typically around 2. Defines how compressed the pattern is, needs octaveCount > 1 (1.5 to 10)',
         min: 1.5,
         max: 10,
         step: 0.01,
@@ -6337,9 +6326,9 @@ export const PAPER_SHADERS = {
         key: 'thickness',
         label: 'Thickness',
         type: 'number',
-        description: 'Border base width (0 to 1)',
+        description: 'Border base width (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -6399,9 +6388,10 @@ export const PAPER_SHADERS = {
         key: 'intensity',
         label: 'Intensity',
         type: 'number',
-        description: 'Thickness of individual color spots (0 to 1)',
+        description:
+          'Thickness of individual color spots, amplified by softness (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -6409,16 +6399,16 @@ export const PAPER_SHADERS = {
         label: 'Bloom',
         type: 'number',
         description:
-          'Power of glow, 0 = normal blending, 1 = additive blending (0 to 1)',
+          'Power of glow, 0 = normal color blending, 1 = fully additive blending (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'spots',
         label: 'Spots',
         type: 'number',
-        description: 'Number of spots added for each color (1 to 4)',
+        description: 'Number of spots added for each color (1 to 4, integer)',
         min: 1,
         max: 4,
         step: 1,
@@ -6427,16 +6417,15 @@ export const PAPER_SHADERS = {
         key: 'spotSize',
         label: 'Spot Size',
         type: 'number',
-        description: 'Angular size of spots (0 to 1)',
-        min: 0,
-        max: 1,
+        description: 'Angular size of spots (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'pulse',
         label: 'Pulse',
         type: 'number',
-        description: 'Optional pulsing animation intensity (0 to 1)',
+        description: 'Optional pulsing animation (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -6445,18 +6434,20 @@ export const PAPER_SHADERS = {
         key: 'smoke',
         label: 'Smoke',
         type: 'number',
-        description: 'Optional noisy shape extending the border (0 to 1)',
+        description:
+          'Optional noisy shape extending the border shape (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'smokeSize',
         label: 'Smoke Size',
         type: 'number',
-        description: 'Size of the smoke effect, needs smoke > 0 (0 to 1)',
+        description:
+          'Size of the smoke effect, needs smoke > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
@@ -6749,9 +6740,9 @@ export const PAPER_SHADERS = {
         label: 'Steps Per Color',
         type: 'number',
         description:
-          'Number of extra colors between base colors, 1 = N colors, 2 = 2×N, etc., needs 2+ colors (1 to 10)',
+          'Number of extra colors between base colors (1 = N colors, 2 = 2×N, 3 = 3×N, …), needs 2+ colors (min 1, integer, recommended 1 to 10)',
         min: 1,
-        max: 10,
+        recommendedRange: [1, 10],
         step: 1,
       },
       {
@@ -6759,7 +6750,7 @@ export const PAPER_SHADERS = {
         label: 'Softness',
         type: 'number',
         description:
-          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient, needs 2+ colors (0 to 1)',
+          'Color transition sharpness (0 = hard edge, 1 = smooth gradient), needs 2+ colors (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -6898,7 +6889,7 @@ export const PAPER_SHADERS = {
           frame: 0,
           colors: ['#ffffff', '#ff9e9e', '#5f57ff', '#00f7ff'],
           stepsPerColor: 1,
-          softness: 1,
+          softness: 0.5,
         },
       },
     ],
@@ -6943,36 +6934,36 @@ export const PAPER_SHADERS = {
         key: 'noiseScale',
         label: 'Noise Scale',
         type: 'number',
-        description: 'Noise frequency (0.01 to 5)',
-        min: 0.01,
-        max: 5,
+        description: 'Noise frequency (min 0, recommended 0 to 5)',
+        min: 0,
+        recommendedRange: [0, 5],
         step: 0.01,
       },
       {
         key: 'thickness',
         label: 'Thickness',
         type: 'number',
-        description: 'Thickness of the ring shape (0.01 to 1)',
-        min: 0.01,
-        max: 1,
+        description: 'Thickness of the ring shape (min 0, recommended 0 to 1)',
+        min: 0,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'radius',
         label: 'Radius',
         type: 'number',
-        description: 'Radius of the ring shape (0 to 1)',
+        description: 'Radius of the ring shape (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'innerShape',
         label: 'Inner Shape',
         type: 'number',
-        description: 'Ring inner fill amount, needs radius > 0 (0 to 4)',
+        description: 'Ring inner fill, needs radius > 0 (0 to 2)',
         min: 0,
-        max: 4,
+        max: 2,
         step: 0.01,
       },
       {
@@ -6980,9 +6971,9 @@ export const PAPER_SHADERS = {
         label: 'Noise Iterations',
         type: 'number',
         description:
-          'Number of noise layers, more layers gives more details (1 to 8)',
+          'Number of noise layers, more layers gives more details (1 to 8, integer)',
         min: 1,
-        max: 10,
+        max: 8,
         step: 1,
       },
     ],
@@ -7132,7 +7123,7 @@ export const PAPER_SHADERS = {
           noiseIterations: 3,
           radius: 0.4,
           thickness: 0.8,
-          innerShape: 4,
+          innerShape: 2,
         },
       },
       {
@@ -7151,7 +7142,7 @@ export const PAPER_SHADERS = {
           colorBack: '#81ADEC',
           colors: ['#ffffff'],
           noiseScale: 3,
-          noiseIterations: 10,
+          noiseIterations: 8,
           radius: 0.5,
           thickness: 0.65,
           innerShape: 0.85,
@@ -7187,7 +7178,7 @@ export const PAPER_SHADERS = {
       strokeTaper: 0,
       strokeCap: 0,
       noise: 0,
-      noiseFrequency: 0,
+      noiseFrequency: 0.3,
       softness: 0,
       speed: 1,
       frame: 0,
@@ -7220,9 +7211,8 @@ export const PAPER_SHADERS = {
         label: 'Distortion',
         type: 'number',
         description:
-          'Power of shape distortion applied along the spiral (0 to 1)',
-        min: 0,
-        max: 1,
+          'Power of shape distortion applied along the spiral (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -7239,9 +7229,10 @@ export const PAPER_SHADERS = {
         label: 'Stroke Taper',
         type: 'number',
         description:
-          'How much stroke loses width away from center, 0 = full visibility (0 to 1)',
-        min: 0,
+          'How much the stroke thins away from center, 0 = constant width (-1 to 1, recommended 0 to 1)',
+        min: -1,
         max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -7249,7 +7240,7 @@ export const PAPER_SHADERS = {
         label: 'Stroke Cap',
         type: 'number',
         description:
-          'Extra stroke width at the center, needs strokeWidth ≠ 0.5 (0 to 1)',
+          'Round cap at the start of the stroke, 0 = pointed, 1 = round (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -7258,9 +7249,9 @@ export const PAPER_SHADERS = {
         key: 'noiseFrequency',
         label: 'Noise Frequency',
         type: 'number',
-        description: 'Noise frequency, needs noise > 0 (0 to 1)',
+        description: 'Noise frequency, needs noise > 0 (0 to 2)',
         min: 0,
-        max: 1,
+        max: 2,
         step: 0.01,
       },
       {
@@ -7268,9 +7259,9 @@ export const PAPER_SHADERS = {
         label: 'Noise',
         type: 'number',
         description:
-          'Noise distortion applied over the canvas, needs noiseFrequency > 0 (0 to 1)',
+          'Noise distortion applied over the canvas, needs noiseFrequency > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -7278,9 +7269,9 @@ export const PAPER_SHADERS = {
         label: 'Softness',
         type: 'number',
         description:
-          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (0 to 1)',
+          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
@@ -7388,7 +7379,7 @@ export const PAPER_SHADERS = {
           strokeTaper: 0,
           strokeCap: 0,
           noise: 0,
-          noiseFrequency: 0,
+          noiseFrequency: 0.3,
           softness: 0,
           speed: 1,
           frame: 0,
@@ -7432,11 +7423,11 @@ export const PAPER_SHADERS = {
           originY: 0.5,
           worldWidth: 0,
           worldHeight: 0,
-          colorBack: '#effafe',
-          colorFront: '#bf40a0',
+          colorBack: '#bf40a0',
+          colorFront: '#effafe',
           density: 0.9,
           distortion: 0,
-          strokeWidth: 0.75,
+          strokeWidth: 0.28,
           strokeTaper: 0.18,
           strokeCap: 1,
           noise: 0.74,
@@ -7501,7 +7492,7 @@ export const PAPER_SHADERS = {
       waveXShift: 0.6,
       waveY: 1,
       waveYShift: 0.21,
-      mixing: 0.93,
+      mixing: 0.69,
       grainMixer: 0,
       grainOverlay: 0,
     },
@@ -7510,18 +7501,18 @@ export const PAPER_SHADERS = {
         key: 'positions',
         label: 'Positions',
         type: 'number',
-        description: 'Color spots placement seed (0 to 100)',
-        min: 0,
-        max: 100,
+        description:
+          'Color spots placement seed (no limits, recommended 0 to 100)',
+        recommendedRange: [0, 100],
         step: 0.01,
       },
       {
         key: 'waveX',
         label: 'Wave X',
         type: 'number',
-        description: 'Strength of sine wave distortion along X axis (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Strength of sine wave distortion along X axis (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -7529,18 +7520,17 @@ export const PAPER_SHADERS = {
         label: 'Wave XShift',
         type: 'number',
         description:
-          'Phase offset applied to the X-axis wave, needs waveX > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Phase offset applied to the X-axis wave, needs waveX > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'waveY',
         label: 'Wave Y',
         type: 'number',
-        description: 'Strength of sine wave distortion along Y axis (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Strength of sine wave distortion along Y axis (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -7548,9 +7538,8 @@ export const PAPER_SHADERS = {
         label: 'Wave YShift',
         type: 'number',
         description:
-          'Phase offset applied to the Y-axis wave, needs waveY > 0 (0 to 1)',
-        min: 0,
-        max: 1,
+          'Phase offset applied to the Y-axis wave, needs waveY > 0 (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -7558,7 +7547,7 @@ export const PAPER_SHADERS = {
         label: 'Mixing',
         type: 'number',
         description:
-          'Blending behavior, 0 = hard stripes, 0.5 = smooth, 1 = gradual blend (0 to 1)',
+          'Blending behavior, sharper vs. smoother color transitions (0 to 1)',
         min: 0,
         max: 1,
         step: 0.01,
@@ -7568,18 +7557,19 @@ export const PAPER_SHADERS = {
         label: 'Grain Mixer',
         type: 'number',
         description:
-          'Strength of grain distortion applied to shape edges (0 to 1)',
+          'Strength of grain distortion applied to the shapes’ edges (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'grainOverlay',
         label: 'Grain Overlay',
         type: 'number',
-        description: 'Post-processing black/white grain overlay (0 to 1)',
+        description:
+          'Post-processing b/w grain overlay (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
@@ -7687,7 +7677,7 @@ export const PAPER_SHADERS = {
           waveXShift: 0.6,
           waveY: 1,
           waveYShift: 0.21,
-          mixing: 0.93,
+          mixing: 0.69,
           grainMixer: 0,
           grainOverlay: 0,
         },
@@ -7712,7 +7702,7 @@ export const PAPER_SHADERS = {
           waveXShift: 0,
           waveY: 1,
           waveYShift: 0,
-          mixing: 0,
+          mixing: 0.2,
           grainMixer: 0.37,
           grainOverlay: 0.78,
         },
@@ -7737,7 +7727,7 @@ export const PAPER_SHADERS = {
           waveXShift: 0.7,
           waveY: 0.7,
           waveYShift: 0.7,
-          mixing: 0.5,
+          mixing: 0.37,
           grainMixer: 0,
           grainOverlay: 0,
         },
@@ -7762,7 +7752,7 @@ export const PAPER_SHADERS = {
           waveXShift: 0,
           waveY: 0.95,
           waveYShift: 0.64,
-          mixing: 0.5,
+          mixing: 0.37,
           grainMixer: 0,
           grainOverlay: 0,
         },
@@ -7814,18 +7804,18 @@ export const PAPER_SHADERS = {
         key: 'radius',
         label: 'Radius',
         type: 'number',
-        description: 'Size of the shape (0 to 3)',
+        description: 'Size of the shape (min 0, recommended 0 to 3)',
         min: 0,
-        max: 3,
+        recommendedRange: [0, 3],
         step: 0.01,
       },
       {
         key: 'focalDistance',
         label: 'Focal Distance',
         type: 'number',
-        description: 'Distance of the focal point from center (0 to 3)',
-        min: 0,
-        max: 3,
+        description:
+          'Distance of the focal point from center (no limits, recommended 0 to 3)',
+        recommendedRange: [0, 3],
         step: 0.01,
       },
       {
@@ -7833,18 +7823,18 @@ export const PAPER_SHADERS = {
         label: 'Focal Angle',
         type: 'number',
         description:
-          'Angle of the focal point in degrees, needs focalDistance > 0 (0 to 360)',
-        min: 0,
-        max: 360,
+          'Angle of the focal point in degrees, needs focalDistance > 0',
+        recommendedRange: [-360, 360],
         step: 0.01,
       },
       {
         key: 'falloff',
         label: 'Falloff',
         type: 'number',
-        description: 'Gradient decay, 0 = equal color distribution (-1 to 1)',
+        description:
+          'Gradient decay, 0 = equal color distribution (min -1, recommended -1 to 1)',
         min: -1,
-        max: 1,
+        recommendedRange: [-1, 1],
         step: 0.01,
       },
       {
@@ -7852,18 +7842,19 @@ export const PAPER_SHADERS = {
         label: 'Mixing',
         type: 'number',
         description:
-          'Blending behavior, 0 = hard stripes, 1 = smooth gradient (0 to 1)',
+          'Blending behavior, sharper vs. smoother color transitions (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'distortion',
         label: 'Distortion',
         type: 'number',
-        description: 'Strength of radial distortion (0 to 1)',
+        description:
+          'Strength of radial distortion (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -7880,9 +7871,9 @@ export const PAPER_SHADERS = {
         label: 'Distortion Freq',
         type: 'number',
         description:
-          'Radial distortion frequency, needs distortion > 0 (0 to 20)',
+          'Radial distortion frequency, needs distortion > 0 (min 0, recommended 0 to 40)',
         min: 0,
-        max: 20,
+        recommendedRange: [0, 40],
         step: 0.01,
       },
       {
@@ -7890,18 +7881,19 @@ export const PAPER_SHADERS = {
         label: 'Grain Mixer',
         type: 'number',
         description:
-          'Strength of grain distortion applied to shape edges (0 to 1)',
+          'Strength of grain distortion applied to the shapes’ edges (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'grainOverlay',
         label: 'Grain Overlay',
         type: 'number',
-        description: 'Post-processing black/white grain overlay (0 to 1)',
+        description:
+          'Post-processing b/w grain overlay (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
@@ -8157,18 +8149,20 @@ export const PAPER_SHADERS = {
         key: 'bandCount',
         label: 'Band Count',
         type: 'number',
-        description: 'Number of color bands, 0 = concentric ripples (0 to 15)',
+        description:
+          'Number of color bands, 0 for concentric ripples (min 0, integer, recommended 0 to 15)',
         min: 0,
-        max: 15,
+        recommendedRange: [0, 15],
         step: 1,
       },
       {
         key: 'twist',
         label: 'Twist',
         type: 'number',
-        description: 'Vortex power, 0 = straight sectoral shapes (0 to 1)',
+        description:
+          'Vortex power, 0 = straight sectoral shapes (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -8176,9 +8170,9 @@ export const PAPER_SHADERS = {
         label: 'Center',
         type: 'number',
         description:
-          'How far from the center the swirl colors begin to appear, needs twist > 0 (0 to 1)',
+          'How far from the center the swirl colors begin to appear, needs twist > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -8186,9 +8180,8 @@ export const PAPER_SHADERS = {
         label: 'Proportion',
         type: 'number',
         description:
-          'Blend point between colors, 0.5 = equal distribution (0 to 1)',
-        min: 0,
-        max: 1,
+          'Blend point between colors, 0.5 = equal distribution (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -8196,18 +8189,19 @@ export const PAPER_SHADERS = {
         label: 'Softness',
         type: 'number',
         description:
-          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (0 to 1)',
+          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'noiseFrequency',
         label: 'Noise Frequency',
         type: 'number',
-        description: 'Noise frequency, needs noise > 0 (0 to 1)',
+        description:
+          'Noise frequency, needs noise > 0 (min 0, recommended 0 to 2)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 2],
         step: 0.01,
       },
       {
@@ -8442,9 +8436,9 @@ export const PAPER_SHADERS = {
         label: 'Steps Per Color',
         type: 'number',
         description:
-          'Number of extra colors between base colors, 1 = N colors, 2 = 2×N, etc., needs 2+ colors (1 to 3)',
+          'Number of extra colors between base colors (1 = N colors, 2 = 2×N, 3 = 3×N, …), needs 2+ colors (1 to 5, integer)',
         min: 1,
-        max: 3,
+        max: 5,
         step: 1,
       },
       {
@@ -8474,9 +8468,10 @@ export const PAPER_SHADERS = {
         key: 'gap',
         label: 'Gap',
         type: 'number',
-        description: 'Width of the border/gap between cells (0 to 0.1)',
+        description:
+          'Width of the border/gap between cells (min 0, recommended 0 to 0.1)',
         min: 0,
-        max: 0.1,
+        recommendedRange: [0, 0.1],
         step: 0.01,
       },
       {
@@ -8484,9 +8479,9 @@ export const PAPER_SHADERS = {
         label: 'Glow',
         type: 'number',
         description:
-          'Strength of the radial inner shadow inside cells, needs colorGlow alpha > 0 (0 to 1)',
+          'Strength of the radial inner shadow inside cells, needs colorGlow alpha > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
@@ -8700,9 +8695,8 @@ export const PAPER_SHADERS = {
         label: 'Proportion',
         type: 'number',
         description:
-          'Blend point between colors, 0.5 = equal distribution (0 to 1)',
-        min: 0,
-        max: 1,
+          'Blend point between two colors, 0.5 = equal distribution (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -8710,18 +8704,19 @@ export const PAPER_SHADERS = {
         label: 'Softness',
         type: 'number',
         description:
-          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (0 to 1)',
+          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1.5,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'distortion',
         label: 'Distortion',
         type: 'number',
-        description: 'Strength of noise-based distortion (0 to 1)',
+        description:
+          'Strength of noise-based distortion (min 0, recommended 0 to 2)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 2],
         step: 0.01,
       },
       {
@@ -8729,9 +8724,9 @@ export const PAPER_SHADERS = {
         label: 'Swirl',
         type: 'number',
         description:
-          'Strength of the swirl distortion, needs swirlIterations > 1 (0 to 1)',
+          'Strength of the swirl distortion, needs swirlIterations > 1 (min 0, recommended 0 to 2)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 2],
         step: 0.01,
       },
       {
@@ -8739,8 +8734,8 @@ export const PAPER_SHADERS = {
         label: 'Swirl Iterations',
         type: 'number',
         description:
-          'Number of layered swirl passes as an integer, needs swirl > 0 (2 to 20)',
-        min: 2,
+          'Number of layered swirl passes (integer), needs swirl > 0 (1 to 20, integer)',
+        min: 1,
         max: 20,
         step: 1,
       },
@@ -8748,9 +8743,10 @@ export const PAPER_SHADERS = {
         key: 'shapeScale',
         label: 'Shape Scale',
         type: 'number',
-        description: 'Zoom level of the base pattern (0 to 1)',
+        description:
+          'Zoom level of the base pattern (min 0, recommended 0 to 2)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 2],
         step: 0.01,
       },
       {
@@ -8890,7 +8886,7 @@ export const PAPER_SHADERS = {
           frame: 0,
           colors: ['#a7e58b', '#324472', '#0a180d'],
           proportion: 0.64,
-          softness: 1.5,
+          softness: 1,
           distortion: 0.2,
           swirl: 0.86,
           swirlIterations: 7,
@@ -9044,9 +9040,9 @@ export const PAPER_SHADERS = {
         label: 'Highlights',
         type: 'number',
         description:
-          'Coloring added over image/background following caustic shape, needs colorHighlight alpha > 0 (0 to 1)',
+          'Coloring added over the image/background, following the caustic shape, needs colorHighlight alpha > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -9054,9 +9050,9 @@ export const PAPER_SHADERS = {
         label: 'Layering',
         type: 'number',
         description:
-          'Power of 2nd layer of caustic distortion, needs caustic or highlights > 0 (0 to 1)',
+          'Power of 2nd layer of caustic distortion, needs caustic or highlights > 0 (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -9064,9 +9060,8 @@ export const PAPER_SHADERS = {
         label: 'Waves',
         type: 'number',
         description:
-          'Additional distortion based on simplex noise, independent from caustic (0 to 1)',
-        min: 0,
-        max: 1,
+          'Additional distortion based in simplex noise, independent from caustic (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
@@ -9083,18 +9078,19 @@ export const PAPER_SHADERS = {
         key: 'caustic',
         label: 'Caustic',
         type: 'number',
-        description: 'Power of caustic distortion, needs image (0 to 1)',
-        min: 0,
-        max: 1,
+        description:
+          'Power of caustic distortion, needs image (no limits, recommended 0 to 1)',
+        recommendedRange: [0, 1],
         step: 0.01,
       },
       {
         key: 'size',
         label: 'Size',
         type: 'number',
-        description: 'Pattern scale relative to the image (0.01 to 7)',
-        min: 0.01,
-        max: 7,
+        description:
+          'Pattern scale relative to the image (min 0, recommended 0.01 to 7)',
+        min: 0,
+        recommendedRange: [0.01, 7],
         step: 0.01,
       },
     ],
@@ -9322,7 +9318,7 @@ export const PAPER_SHADERS = {
         label: 'Shape',
         type: 'number',
         description:
-          'Line shape, 0 = zigzag, 1 = sine, 2-3 = irregular waves, fractional values morph between shapes, needs amplitude > 0, frequency > 0 (0 to 3)',
+          'Line shape: 0 = zigzag, 1 = sine, 2 and 3 = irregular waves, morphing gradually in between, needs amplitude > 0, frequency > 0 (0 to 3)',
         min: 0,
         max: 3,
         step: 0.01,
@@ -9331,9 +9327,10 @@ export const PAPER_SHADERS = {
         key: 'frequency',
         label: 'Frequency',
         type: 'number',
-        description: 'Wave frequency, needs amplitude > 0 (0 to 2)',
+        description:
+          'Wave frequency, needs amplitude > 0 (min 0, recommended 0 to 2)',
         min: 0,
-        max: 2,
+        recommendedRange: [0, 2],
         step: 0.01,
       },
       {
@@ -9341,18 +9338,18 @@ export const PAPER_SHADERS = {
         label: 'Amplitude',
         type: 'number',
         description:
-          'Wave amplitude, at frequency = 0 it only shifts the lines (0 to 1)',
-        min: 0,
-        max: 1,
+          'Wave amplitude, at frequency = 0 it only shifts the lines (no limits, recommended 0 to 10)',
+        recommendedRange: [0, 10],
         step: 0.01,
       },
       {
         key: 'spacing',
         label: 'Spacing',
         type: 'number',
-        description: 'Space between every two wavy lines (0 to 2)',
+        description:
+          'Space between every two wavy lines (min 0, recommended 0 to 10)',
         min: 0,
-        max: 2,
+        recommendedRange: [0, 10],
         step: 0.01,
       },
       {
@@ -9370,9 +9367,9 @@ export const PAPER_SHADERS = {
         label: 'Softness',
         type: 'number',
         description:
-          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (0 to 1)',
+          'Color transition sharpness, 0 = hard edge, 1 = smooth gradient (min 0, recommended 0 to 1)',
         min: 0,
-        max: 1,
+        recommendedRange: [0, 1],
         step: 0.01,
       },
     ],
